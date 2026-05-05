@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "~/.pyenv/versions/energy-audit/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.kernelSpecFindPreferred": "energy-audit",
+  "editor.formatOnSave": true,
+  "editor.rulers": [88],
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.python"
+  }
+}

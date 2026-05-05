@@ -1,0 +1,37 @@
+# Core LLM / agent framework
+langchain==0.3.25
+langchain-community==0.3.23
+langchain-openai==0.3.16
+openai==1.82.0                  # used to call local Ollama OpenAI-compatible endpoint
+
+# RAG / vector store
+chromadb==0.6.3
+sentence-transformers==4.1.0    # local embedding model (no external API needed)
+tiktoken==0.9.0                 # token counting for chunk sizing
+
+# Document ingestion
+pypdf==5.4.0                    # PDF regulatory documents (REMIT, Directives)
+unstructured==0.17.2            # mixed-format document loader
+python-docx==1.1.2              # Word documents (ACER guidance)
+beautifulsoup4==4.13.4          # HTML regulatory pages
+lxml==5.4.0                     # XML parser used by beautifulsoup4
+
+# Solidity / smart contract tooling
+slither-analyzer==0.11.3        # static pre-filter before LLM audit
+crytic-compile==0.3.9           # dependency of slither
+
+# Notebook / development
+jupyter==1.1.1
+ipykernel==6.29.5
+ipywidgets==8.1.5
+nbformat==5.10.4
+
+# Output / formatting
+rich==14.0.0                    # pretty console output for audit reports
+python-dotenv==1.1.0            # .env file loading
+pydantic==2.11.4                # structured output validation for audit JSON
+
+# Utilities
+requests==2.32.3
+tenacity==9.1.2                 # retry logic for Ollama API calls
+tqdm==4.67.1                    # progress bars for corpus ingestion
