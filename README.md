@@ -153,7 +153,21 @@ code .
 # Select kernel: Energy Audit (Python 3.11) in any notebook
 ```
 
-### 9. Run the pipeline notebooks in order
+### 9. Install all extensions in VS Code
+
+```bash
+# Install jq if not already present
+sudo apt install -y jq
+
+# Parse and install
+jq -r '.recommendations[]' ~/energy-audit/.vscode/extensions.json | \
+  xargs -I {} code --install-extension {}
+
+# Verify all were installed correctly
+code --list-extensions | sort
+```
+
+### 10. Run the pipeline notebooks in order
 
 | Notebook | Purpose |
 |---|---|

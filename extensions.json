@@ -2,9 +2,16 @@
   "recommendations": [
     "ms-python.python",
     "ms-python.vscode-pylance",
+    "charliermarsh.ruff",
     "ms-toolsai.jupyter",
-    "ms-vscode-remote.remote-wsl",
+    "nomicfoundation.hardhat-solidity",
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    "mechatroner.rainbow-csv",
     "tamasfe.even-better-toml",
-    "esbenp.prettier-vscode"
+    "mikestead.dotenv",
+    "usernamehw.errorlens",
+    "humao.rest-client",
+    "gruntfuggly.todo-tree"
   ]
 }
