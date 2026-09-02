@@ -52,7 +52,7 @@ notebooks/data/retrieval/
 # Large regenerable artifacts (rebuilt by Ollama / the evaluation harness;
 # kept out of git so the repo stays light). Figures (PNG), small aggregate
 # result tables (CSV/JSON), the benchmark definition, and per-query evidence
-# JSONLs are intentionally KEPT — they are the citation-grade artifacts.
+# JSONLs are intentionally KEPT - they are the citation-grade artifacts.
 notebooks/data/neo4j/
 notebooks/data/evaluation/generation/
 notebooks/data/evaluation/pre_hybrid_gen_flip/

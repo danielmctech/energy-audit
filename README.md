@@ -1,9 +1,9 @@
-# EU Energy Regulatory Corpus — Hybrid Sparse-Dense-Graph RAG
+# EU Energy Regulatory Corpus - Hybrid Sparse-Dense-Graph RAG
 
 A six-notebook pipeline that ingests a 25-document EU energy-regulatory corpus
 (EU electricity Regulation/Directive, REMIT/ACER GDPR, NIS2, ENTSO-E, national
 TSO/DSO rules), builds a lineage-traceable chunk corpus and a regulatory
-knowledge graph, and exposes a hybrid retrieval layer — retrieval only, no
+knowledge graph, and exposes a hybrid retrieval layer - retrieval only, no
 generation.
 
 ---
@@ -118,7 +118,7 @@ ollama ps                        # verify both load on GPU
 ```
 
 No vector DB or embeddings model needs to be pulled manually: `05` builds its
-dense index locally — `sentence-transformers` downloads `all-MiniLM-L6-v2` on
+dense index locally - `sentence-transformers` downloads `all-MiniLM-L6-v2` on
 first run, `faiss-cpu` is a pure CPU library, and `rank_bm25` is pure Python.
 
 ### 5. Install Python dependencies
@@ -140,7 +140,7 @@ python -m ipykernel install --user \
 
 ```bash
 cp .env.example .env
-# Edit .env — point OLLAMA_BASE_URL / ENERGY_AUDIT_REASONER at your setup
+# Edit .env - point OLLAMA_BASE_URL / ENERGY_AUDIT_REASONER at your setup
 ```
 
 ### 8. Open in VS Code
@@ -167,14 +167,22 @@ code --list-extensions | sort
 
 ### 10. Run the pipeline notebooks in order
 
- | Notebook | Purpose |
+| Notebook | Purpose |
 |---|---|
-| `notebooks/01_corpus_audit.ipynb` | Corpus audit — document inventory, section/article stats |
-| `notebooks/02_parser_eval.ipynb` | Parser evaluation — layout fidelity against ground truth |
+| `notebooks/01_corpus_audit.ipynb` | Corpus audit - document inventory, section/article stats |
+| `notebooks/02_parser_eval.ipynb` | Parser evaluation - layout fidelity against ground truth |
 | `notebooks/03a_Structure_Maps.ipynb` | Regulatory structure maps (articles, definitions, obligations) |
 | `notebooks/03b_AST_Chunks.ipynb` | AST chunk corpus with lineage IDs (3,640 chunks, 25 docs) |
 | `notebooks/04_Graph_Construction.ipynb` | Knowledge graph: 2,049 nodes, 4,139 edges (CROSS_REFERENCES / AMENDS / DEFINED_IN) |
 | `notebooks/05_Retrieval_Layer.ipynb` | Hybrid Sparse-Dense-Graph RAG + 4-mode ablation |
+
+### Per-notebook guides
+
+Each notebook has a short guide in [`docs/notebooks/`](docs/notebooks/README.md) -
+what it does, its inputs/outputs, where the logic lives in `src/`, and its
+importance to the thesis (ranked from prerequisite → contribution). Read the
+[README](docs/notebooks/README.md) for the importance table and the
+`lineage_id` contract that ties the pipeline together.
 
 ### RAG retrieval layer
 
@@ -268,7 +276,7 @@ energy-audit/
 Copy `.env.example` to `.env` and edit as needed:
 
 ```
-# Paths (optional — defaults to the repo root this script was started from)
+# Paths (optional - defaults to the repo root this script was started from)
 # ENERGY_AUDIT_ROOT=/path/to/energy-audit
 
 # Ollama (used by 02/03a LLM structure extraction)
@@ -285,4 +293,4 @@ RETRIEVAL_EXTRA_DENSE=                      # optional: JSON list of extra dense
 
 ## License
 
-MIT License — see `LICENSE` for details.
+MIT License - see `LICENSE` for details.
