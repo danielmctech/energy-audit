@@ -1,6 +1,6 @@
 # 04 - Graph Construction
 
-**Pipeline position:** `01 → 02 → 03a → 03b → **04** → 05 → 06`
+**Pipeline position:** `01 → 02 → 03a → 03b → 04 → 05 → 06`
 **Thesis importance:** *** **Differentiator** - this is what makes the
 system "GraphRAG" rather than plain RAG. It builds the knowledge graph
 (`05`/`06` expand over it).

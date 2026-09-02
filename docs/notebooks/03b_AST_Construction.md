@@ -1,7 +1,7 @@
 # 03b - AST Construction
 
-**Pipeline position:** `01 → 02 → 03a → **03b** → 04 → 05 → 06`
-**Thesis importance:** *** **Core contract** - it defines the
+**Pipeline position:** `01 → 02 → 03a → 03b → 04 → 05 → 06`
+**Thesis importance:** **Core contract** - it defines the
 **`lineage_id`** that is the join key for the whole GraphRAG + evaluation
 stack. This is the single most load-bearing notebook for the *claim*.
 

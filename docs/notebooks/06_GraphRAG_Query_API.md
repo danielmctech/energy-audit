@@ -1,6 +1,6 @@
 # 06 - GraphRAG Query API (Neo4j)
 
-**Pipeline position:** `01 → 02 → 03a → 03b → 04 → 05 → **06**`
+**Pipeline position:** `01 → 02 → 03a → 03b → 04 → 05 → 06`
 **Thesis importance:** *** **End-to-end** - the first place retrieval meets
 *generation* and provenance, the full pipeline as a question→answer.
 

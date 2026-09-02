@@ -1,7 +1,7 @@
 # 03a - Structure Extraction
 
-**Pipeline position:** `01 → 02 → **03a** → 03b → 04 → 05 → 06`
-**Thesis importance:** *** **Foundation** - produces the per-document
+**Pipeline position:** `01 → 02 → 03a → 03b → 04 → 05 → 06`
+**Thesis importance:** **Foundation** - produces the per-document
 structure that `03b` tree-ifies and `04` graph-ifies.
 
 ## Purpose

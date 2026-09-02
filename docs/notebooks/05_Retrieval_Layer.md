@@ -1,6 +1,6 @@
 # 05 - Retrieval Layer (Hybrid Sparse-Dense-Graph)
 
-**Pipeline position:** `01 → 02 → 03a → 03b → 04 → **05** → 06`
+**Pipeline position:** `01 → 02 → 03a → 03b → 04 → 05 → 06`
 **Thesis importance:** *** **The system** - this notebook *is* the primary
 contribution. Everything before it is feeding; everything after it is
 demonstrating or measuring.

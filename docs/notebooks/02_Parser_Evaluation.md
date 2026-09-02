@@ -1,7 +1,7 @@
 # 02 - Parser Evaluation
 
-**Pipeline position:** `01 → **02** → 03a → 03b → 04 → 05 → 06`
-**Thesis importance:** *** **Method-critical** - it decides *which* parser
+**Pipeline position:** `01 → 02 → 03a → 03b → 04 → 05 → 06`
+**Thesis importance:** **Method-critical** - it decides *which* parser
 feeds the whole stack, so every choice after it inherits this result.
 
 ## Purpose

@@ -1,7 +1,7 @@
 # 01 - Corpus Normalisation & Metadata Audit
 
 **Pipeline position:** `01 (first) → 02 → 03a → 03b → 04 → 05 → 06`
-**Thesis importance:** * **Prerequisite** - it protects every downstream
+**Thesis importance:** **Prerequisite** - it protects every downstream
 result by catching corpus problems *before* they contaminate retrieval.
 
 ## Purpose
