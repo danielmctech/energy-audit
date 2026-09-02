@@ -2,7 +2,7 @@
 
 **Pipeline position:** off-pipeline (read-only over the live `04` graph + one
 LLM trace through `06`).
-**Thesis importance:** ** **Demonstrative** - it is the human-readable
+**Thesis importance:** **Demonstrative** - it is the human-readable
 evidence that the graph is real, rich, and queryable, and produces paste-ready
 Cypher for the thesis and for a reader's own Neo4j Browser.
 

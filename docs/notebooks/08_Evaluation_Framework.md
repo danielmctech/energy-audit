@@ -2,7 +2,7 @@
 
 **Pipeline position:** final (`01 → … → 06`, then `07` as read-only, then
 **`08`**).
-**Thesis importance:** **** **The contribution** - *all* the thesis numbers,
+**Thesis importance:** **The contribution** - *all* the thesis numbers,
 tables, figures, statistics, and the honest measurement of negative results
 come from this notebook.
 

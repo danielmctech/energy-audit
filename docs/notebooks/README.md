@@ -17,15 +17,15 @@ Two different things are being ranked - don't conflate them:
 
 | Notebook | Pipeline position | Thesis importance | One-line role |
 |---|---|---|---|
-| [`01`](01_corpus_normalisation_and_Metadata_Audit.md) Corpus audit | 1 (first) | * Prerequisite | Validate the corpus before anything touches it |
-| [`02`](02_Parser_Evaluation.md) Parser evaluation | 2 | *** Method-critical | Decide which PDF parser feeds the whole stack |
-| [`03a`](03a_Structure_Extraction.md) Structure extraction | 3 | *** Foundation | Derive per-document structure maps (regex only) |
-| [`03b`](03b_AST_Construction.md) AST construction | 4 | *** Core contract | Build the AST + chunks + the `lineage_id` RAG contract |
-| [`04`](04_Graph_Construction.md) Graph construction | 5 | *** Differentiator | Build the knowledge graph the GraphRAG arm expands over |
-| [`05`](05_Retrieval_Layer.md) Retrieval layer | 6 | *** **The system** | Hybrid sparse+dense(+graph) retrieval - `retrieve()` |
-| [`06`](06_GraphRAG_Query_API.md) GraphRAG query API | 7 | *** End-to-end | Neo4j GraphRAG: retrieval → provenance context → local LLM |
-| [`07`](07_Graph_Exploration.md) Graph exploration | off-pipeline | ** Demonstrative | Read-only Cypher + a live question→documents trace |
-| [`08`](08_Evaluation_Framework.md) Evaluation framework | final | **** **The contribution** | All thesis numbers, tables, figures, statistics |
+ | [`01`](01_corpus_normalisation_and_Metadata_Audit.md) Corpus audit | 1 (first) | Prerequisite | Validate the corpus before anything touches it |
+ | [`02`](02_Parser_Evaluation.md) Parser evaluation | 2 | Method-critical | Decide which PDF parser feeds the whole stack |
+ | [`03a`](03a_Structure_Extraction.md) Structure extraction | 3 | Foundation | Derive per-document structure maps (articles, definitions, obligations) |
+ | [`03b`](03b_AST_Construction.md) AST construction | 4 | Core contract | Build the AST + chunks + the `lineage_id` RAG contract |
+ | [`04`](04_Graph_Construction.md) Graph construction | 5 | Differentiator | Build the knowledge graph the GraphRAG arm expands over |
+ | [`05`](05_Retrieval_Layer.md) Retrieval layer | 6 | The system | Hybrid sparse+dense(+graph) retrieval - `retrieve()` |
+ | [`06`](06_GraphRAG_Query_API.md) GraphRAG query API | 7 | End-to-end | Neo4j GraphRAG: retrieval → provenance context → local LLM |
+ | [`07`](07_Graph_Exploration.md) Graph exploration | off-pipeline | Demonstrative | Read-only Cypher + a live question→documents trace |
+ | [`08`](08_Evaluation_Framework.md) Evaluation framework | final | The contribution | All thesis numbers, tables, figures, statistics |
 
 **The four must-reads for the thesis claim are `03b`, `04`, `05`, and
 `08`.** Everything else exists to make those four correct and defensible:
