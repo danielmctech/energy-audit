@@ -1,0 +1,6 @@
+system,em,f1,semantic_sim,cites_target,judge_relevance,judge_faithfulness,judge_groundedness,judge_completeness
+sparse,0.000,0.600,0.864,1.00,4.88,4.85,4.88,4.53
+dense,0.000,0.590,0.842,1.00,4.73,4.90,4.82,4.60
+hybrid,0.000,0.625,0.867,1.00,4.78,4.80,4.83,4.60
+hybrid_graph,0.000,0.601,0.860,1.00,4.78,4.85,4.88,4.63
+neo4j,0.000,0.378,0.761,1.00,4.58,4.73,4.80,4.32

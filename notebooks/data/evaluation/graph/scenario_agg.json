@@ -1,0 +1,38 @@
+{
+  "detection": {
+    "accuracy": 0.6979166666666666,
+    "n": 96,
+    "n_total": 96
+  },
+  "correction_resolved": 0.9375,
+  "n_correction_checked": 48,
+  "cites_responsible": 1.0,
+  "baseline_retrieval": {
+    "rag_dense_fixed": {
+      "hit": 67,
+      "n": 96,
+      "hit_rate": 0.6979166666666666,
+      "mean_rank": 1.3582089552238805
+    },
+    "rag_dense_late": {
+      "hit": 69,
+      "n": 96,
+      "hit_rate": 0.71875,
+      "mean_rank": 1.826086956521739
+    },
+    "rag_contextual": {
+      "hit": 96,
+      "n": 96,
+      "hit_rate": 1.0,
+      "mean_rank": 1.0
+    },
+    "rag_hybrid_graph": {
+      "hit": 90,
+      "n": 96,
+      "hit_rate": 0.9375,
+      "mean_rank": 1.4444444444444444
+    }
+  },
+  "n_rows": 96,
+  "audit_model": "qwen3.8:27b"
+}

@@ -1,0 +1,4 @@
+variant,k,recall
+dense,10,0.833
+dense_ft_s1,10,0.883
+dense_ft_s2,10,0.883

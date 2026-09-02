@@ -1,0 +1,371 @@
+{
+  "per_item": [
+    {
+      "query_id": "q001",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q002",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q003",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q004",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q005",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q006",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q007",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q008",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q009",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q010",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q011",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q012",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q013",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q014",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q015",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q016",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q017",
+      "question_matches_training_query": true,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q018",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q019",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q020",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q021",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q022",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q023",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q024",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q025",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q026",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q027",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q028",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q029",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q030",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q031",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q032",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q033",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q034",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q035",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q036",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q037",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q038",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q039",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q040",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q041",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q042",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q043",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q044",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q045",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q046",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q047",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q048",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q049",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q050",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q051",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q052",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q053",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q054",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q055",
+      "question_matches_training_query": false,
+      "target_is_training_positive": false,
+      "reference_text_in_training_positive": false
+    },
+    {
+      "query_id": "q056",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q057",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q058",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q059",
+      "question_matches_training_query": true,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    },
+    {
+      "query_id": "q060",
+      "question_matches_training_query": false,
+      "target_is_training_positive": true,
+      "reference_text_in_training_positive": true
+    }
+  ],
+  "counts": {
+    "question_verbatim_in_training": 2,
+    "targets_that_are_training_positives": 49,
+    "reference_text_in_training_positives": 49,
+    "n_queries": 60
+  },
+  "risk_note": "LoRA dense encoders were trained ON the gold-set targets (49/60). Finetuned-dense rows are therefore inflated vs a clean baseline; the base-encoder rows are the unbiased estimate. Report both and flag the leakage rather than presenting the finetuned number as a clean win."
+}

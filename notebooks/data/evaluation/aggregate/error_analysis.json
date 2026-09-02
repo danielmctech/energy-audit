@@ -1,0 +1,602 @@
+{
+  "q001": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q002": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q003": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q004": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q005": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q006": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "PARTIAL_RETRIEVAL",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q007": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q008": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q009": {
+    "dense": "CORRECT",
+    "sparse": "PARTIAL_RETRIEVAL",
+    "hybrid": "CORRECT",
+    "graph": "PARTIAL_RETRIEVAL",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q010": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q011": {
+    "dense": "CORRECT",
+    "sparse": "RETRIEVAL_FAILURE",
+    "hybrid": "CORRECT",
+    "graph": "RETRIEVAL_FAILURE",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q012": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q013": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "PARTIAL_RETRIEVAL",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q014": {
+    "dense": "RETRIEVAL_FAILURE",
+    "sparse": "PARTIAL_RETRIEVAL",
+    "hybrid": "RETRIEVAL_FAILURE",
+    "graph": "RETRIEVAL_FAILURE",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "RETRIEVAL_FAILURE",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "RETRIEVAL_FAILURE"
+  },
+  "q015": {
+    "dense": "RETRIEVAL_FAILURE",
+    "sparse": "CORRECT",
+    "hybrid": "PARTIAL_RETRIEVAL",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "PARTIAL_RETRIEVAL",
+    "dense_ft_s1": "RETRIEVAL_FAILURE",
+    "dense_ft_s2": "RETRIEVAL_FAILURE"
+  },
+  "q016": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q017": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "RETRIEVAL_FAILURE",
+    "hybrid": "PARTIAL_RETRIEVAL",
+    "graph": "RETRIEVAL_FAILURE",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "RETRIEVAL_FAILURE",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q018": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q019": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q020": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q021": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q022": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "PARTIAL_RETRIEVAL",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q023": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q024": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q025": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q026": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q027": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q028": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q029": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q030": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q031": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "PARTIAL_RETRIEVAL",
+    "hybrid_graph": "PARTIAL_RETRIEVAL",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q032": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q033": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q034": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q035": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q036": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q037": {
+    "dense": "RETRIEVAL_FAILURE",
+    "sparse": "CORRECT",
+    "hybrid": "PARTIAL_RETRIEVAL",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "PARTIAL_RETRIEVAL",
+    "dense_ft_s1": "RETRIEVAL_FAILURE",
+    "dense_ft_s2": "RETRIEVAL_FAILURE"
+  },
+  "q038": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q039": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q040": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q041": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "PARTIAL_RETRIEVAL",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q042": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "PARTIAL_RETRIEVAL",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q043": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q044": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q045": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q046": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q047": {
+    "dense": "RETRIEVAL_FAILURE",
+    "sparse": "CORRECT",
+    "hybrid": "PARTIAL_RETRIEVAL",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "PARTIAL_RETRIEVAL",
+    "dense_ft_s1": "RETRIEVAL_FAILURE",
+    "dense_ft_s2": "RETRIEVAL_FAILURE"
+  },
+  "q048": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q049": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q050": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q051": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "PARTIAL_RETRIEVAL",
+    "dense_ft_s2": "PARTIAL_RETRIEVAL"
+  },
+  "q052": {
+    "dense": "PARTIAL_RETRIEVAL",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q053": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "CORRECT",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q054": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q055": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q056": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "PARTIAL_RETRIEVAL",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q057": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q058": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q059": {
+    "dense": "CORRECT",
+    "sparse": "PARTIAL_RETRIEVAL",
+    "hybrid": "CORRECT",
+    "graph": "RETRIEVAL_FAILURE",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  },
+  "q060": {
+    "dense": "CORRECT",
+    "sparse": "CORRECT",
+    "hybrid": "CORRECT",
+    "graph": "CORRECT",
+    "neo4j": "RETRIEVAL_FAILURE",
+    "hybrid_graph": "CORRECT",
+    "dense_ft_s1": "CORRECT",
+    "dense_ft_s2": "CORRECT"
+  }
+}

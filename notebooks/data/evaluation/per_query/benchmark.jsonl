@@ -1,0 +1,1448 @@
+[
+  {
+    "query_id": "q001",
+    "question": "Harmonisation of reporting content and templates obligations under dora_2022_2554",
+    "doc_id": "dora_2022_2554",
+    "reference_answer": "## _Article 20_ \n\n## **Harmonisation of reporting content and templates** \n\nThe ESAs, through the Joint Committee, and in consultation with ENISA and the ECB, shall develop: \n\n- (a) common draft regulatory technical standards in order to: \n\n   - (i) establish the content of the reports for major ICT-related incidents in order to reflect the criteria laid down in Article 18(1) and incorporate further elements, such as details for establishing the relevance of the reporting for other Member States and whether it constitutes a major operational or security payment-related incident or not; \n\n   - (ii) determine the time limits for the initial notification and for each report referred to in Article 19(4); \n\n   - (iii) establish the content of the notification for significant cyber threats. \n\nWhen developing those draft regulatory technical standards, the ESAs shall take into account the size and the overall risk profile of the financial entity, and the nature, scale and complexity of its services, activities and operations, and in particular, with a view to ensuring that, for the purposes of this paragraph, point (a), point (ii), different time limits may reflect, as appropriate, specificities of financial sectors, without prejudice to maintaining a consistent approach to ICT-related incident reporting pursuant to this Regulation and to Directive (EU) 2022/2555. The ESAs shall, as applicable, provide justification when deviating from the approaches taken in the context of that Directive; \n\n- (b) common draft implementing technical standards in order to establish the standard forms, templates and procedures for financial entities to report a major ICT-related incident and to notify a significant cyber threat. \n\nThe ESAs shall submit the common draft regulatory technical standards referred to in the first paragraph, point (a), and the common draft implementing technical standards referred to in the first paragraph, point (b), to the Commission by 17 July 2024. \n\nPower is delegated to the Commission to supplement this Regulation by adopting the common regulatory technical standards referred to in the first paragraph, point (a), in accordance with Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010. \n\nPower is conferred on the Commission to adopt the common implementing technical standards referred to in the first paragraph, point (b), in accordance with Article 15 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "dora_2022_2554"
+    ],
+    "relevant_chunk_ids": [
+      "dora_2022_2554:article:20"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Harmonisation of reporting content and templates",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q002",
+    "question": "Organisation for regional operational security coordination obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "_Article 77_ \n\n## **Organisation for regional operational security coordination** \n\n1. The proposal of all TSOs of a capacity calculation region for common provisions for regional operational security coordination pursuant to Article 76(1) shall also include common provisions concerning the organisation of regional operational security coordination, including at least: \n\n- (a)  the appointment of the regional security coordinator(s) that will perform the tasks in paragraph 3 for that capacity calculation region; \n\n- (b)  rules concerning the governance and operation of regional security coordinator(s), ensuring equitable treatment of all member TSOs; \n\n- (c)  where the TSOs propose to appoint more than one regional security coordinator in accordance with subparagraph (a): \n\n   - (i)  a proposal for a coherent allocation of the tasks between the regional security coordinators who will be active in that capacity calculation region. The proposal shall take full account of the need to coordinate the different tasks allocated to the regional security coordinators; \n\nOfficial Journal of the European Union \n\nL 220/55 \n\n25.8.2017 \n\nEN \n\n   - (ii)  an assessment demonstrating that the proposed setup of regional security coordinators and allocation of tasks is efficient, effective and consistent with the regional coordinated capacity calculation established pursuant to Articles 20 and 21 of Regulation (EU) 2015/1222; \n\n   - (iii)  an effective coordination and decision making process to resolve conflicting positions between regional security coordinators within the capacity calculation region. \n\n2. When developing the proposal for common provisions concerning the organisation of regional operational security coordination in paragraph 1, the following requirements shall be met: \n\n- (a)  each TSO shall be covered by at least one regional security coordinator; \n\n(b)  all TSOs shall ensure that the total number of regional security coordinators across the Union is not higher than six. \n\n3. The TSOs of each capacity calculation region shall propose the delegation of the following tasks in accordance with paragraph 1: \n\n- (a)  regional operational security coordination in accordance with Article 78 in order to support TSOs fulfil their obligations for the year-ahead, day-ahead and intraday time-frames in Article 34(3) and Articles 72 and 74; \n\n- (b)  building of common grid model in accordance with Article 79; \n\n- (c)  regional outage coordination in accordance with Article 80, in order to support TSOs fulfil their obligations in Articles 98 and 100; \n\n- (d)  regional adequacy assessment in accordance with Article 81 in order to support TSOs fulfil their obligations under Article 107. \n\n4. In executing its tasks, a regional security coordinator shall take account of data covering at least all capacity calculation regions for which it has been allocated tasks, including the observability areas of all TSOs in those capacity calculation regions.. \n\n5. All regional security coordinators shall coordinate the execution of their tasks in order to facilitate the fulfilment of the objectives of this Regulation. All regional security coordinators shall ensure the harmonization of processes and, where duplication is not justified by reasons of efficiency or by the need to ensure continuity of service, the creation of joint tools to ensure efficient cooperation and coordination between the regional security coordinators.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:77"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Organisation for regional operational security coordination",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q003",
+    "question": "Co-optimised allocation process obligations under entso_ebgl_2017_2195",
+    "doc_id": "entso_ebgl_2017_2195",
+    "reference_answer": "_Article 40_ \n\n## **Co-optimised allocation process** \n\n1. By two years after entry into force of this Regulation, all TSOs shall develop a proposal for a methodology for a co-optimised allocation process of cross-zonal capacity for the exchange of balancing capacity or sharing of reserves. This methodology shall apply for the exchange of balancing capacity or sharing of reserves with a contracting period of not more than one day and where the contracting is done not more than one day in advance of the provision of the balancing capacity. The methodology shall include: \n\n(a)  the notification process for the use of the co-optimised allocation process; \n\n- (b)  a detailed description of how cross-zonal capacity shall be allocated to bids for the exchange of energy and bids for the exchange of balancing capacity or sharing of reserves in a single optimisation process performed for both implicit and explicit auctions; \n\n- (c)  a detailed description of the pricing method, the firmness regime and the sharing of congestion income for the cross-zonal capacity that has been allocated to bids for the exchange of balancing capacity or sharing of reserves via the co-optimised allocation process; \n\n- (d)  the process to define the maximum volume of allocated cross-zonal capacity for the exchange of balancing capacity or sharing of reserves. \n\nOfficial Journal of the European Union \n\nL 312/40 \n\n28.11.2017 \n\nEN \n\n2. This methodology shall be based on a comparison of the actual market value of cross-zonal capacity for the exchange of balancing capacity or sharing of reserves and the actual market value of cross-zonal capacity for the exchange of energy. \n\n3. The pricing method, the firmness regime and the sharing of congestion income for the cross-zonal capacity that has been allocated to bids for the exchange of balancing capacity or sharing of reserves via the co-optimised allocation process shall ensure equal treatment with the cross-zonal capacity allocated to bids for the exchange of energy. \n\n4. Cross-zonal capacity allocated to bids for the exchange of balancing capacity or sharing of reserves via the cooptimised allocation process shall be used only for the exchange of balancing capacity or sharing of reserves and associated exchange of balancing energy.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ebgl_2017_2195"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ebgl_2017_2195:article:40"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Co-optimised allocation process",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q004",
+    "question": "Non-fossil flexibility support schemes obligations under emd_reform_reg_2024_1747",
+    "doc_id": "emd_reform_reg_2024_1747",
+    "reference_answer": "## _Article 19g_ \n\n## **Non-fossil flexibility support schemes** \n\n1. Where investment in non-fossil flexibility is insufficient to achieve the indicative national objective or, where relevant, provisional indicative national objectives defined pursuant to Article 19f, Member States may apply non-fossil flexibility support schemes consisting of payments for the available capacity of non-fossil flexibility without prejudice to Articles 12 and 13. Member States which apply a capacity mechanism shall consider to make the necessary adaptations in the design of the capacity mechanisms to promote the participation of non-fossil flexibility such as demand side response and energy storage, without prejudice to the possibility for those Member States to use the non-fossil flexibility support schemes referred to in this paragraph. \n\n2. The possibility for Member States to apply non-fossil flexibility support measures pursuant to paragraph 1 of this Article shall not preclude Member States from addressing their indicative national objectives defined pursuant to Article 19f by other means.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "emd_reform_reg_2024_1747"
+    ],
+    "relevant_chunk_ids": [
+      "emd_reform_reg_2024_1747:article:19g"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Non-fossil flexibility support schemes",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q005",
+    "question": "Exercise of the delegation obligations under dora_2022_2554",
+    "doc_id": "dora_2022_2554",
+    "reference_answer": "## _Article 57_ \n\n## **Exercise of the delegation** \n\n1. The power to adopt delegated acts is conferred on the Commission subject to the conditions laid down in this Article. \n\n2. The power to adopt delegated acts referred to in Articles 31(6) and 43(2) shall be conferred on the Commission for a period of five years from 17 January 2024. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension not later than three months before the end of each period. \n\n3. The delegation of power referred to in Articles 31(6) and 43(2) may be revoked at any time by the European Parliament or by the Council. A decision to revoke shall put an end to the delegation of the power specified in that decision. It shall take effect the day following the publication of the decision in the _Official Journal of the European Union_ or at a later date specified therein. It shall not affect the validity of any delegated acts already in force. \n\n4. Before adopting a delegated act, the Commission shall consult experts designated by each Member State in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making. \n\n5. As soon as it adopts a delegated act, the Commission shall notify it simultaneously to the European Parliament and to the Council. \n\nOfficial Journal of the European Union \n\nL 333/74 EN \n\n27.12.2022 \n\n6. A delegated act adopted pursuant to Articles 31(6) and 43(2) shall enter into force only if no objection has been expressed either by the European Parliament or by the Council within a period of three months of notification of that act to the European Parliament and the Council or if, before the expiry of that period, the European Parliament and the Council have both informed the Commission that they will not object. That period shall be extended by three months at the initiative of the European Parliament or of the Council. \n\n## _CHAPTER IX_ \n\n## _**Transitional and final provisions**_ \n\nSection I",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "dora_2022_2554"
+    ],
+    "relevant_chunk_ids": [
+      "dora_2022_2554:article:57"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Exercise of the delegation",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q006",
+    "question": "European cyber crisis liaison organisation network (EU-CyCLONe) obligations under nis2_dir_2022_2555",
+    "doc_id": "nis2_dir_2022_2555",
+    "reference_answer": "## _Article 16_ \n\n## **European cyber crisis liaison organisation network (EU-CyCLONe)** \n\n1. EU-CyCLONe is established to support the coordinated management of large-scale cybersecurity incidents and crises at operational level and to ensure the regular exchange of relevant information among Member States and Union institutions, bodies, offices and agencies. \n\n2. EU-CyCLONe shall be composed of the representatives of Member States’ cyber crisis management authorities as well as, in cases where a potential or ongoing large-scale cybersecurity incident has or is likely to have a significant impact on services and activities falling within the scope of this Directive, the Commission. In other cases, the Commission shall participate in the activities of EU-CyCLONe as an observer. \n\nENISA shall provide the secretariat of EU-CyCLONe and support the secure exchange of information as well as provide necessary tools to support cooperation between Member States ensuring secure exchange of information. \n\nWhere appropriate, EU-CyCLONe may invite representatives of relevant stakeholders to participate in its work as observers. \n\n3. EU-CyCLONe shall have the following tasks: \n\n- (a) to increase the level of preparedness of the management of large-scale cybersecurity incidents and crises; \n\n- (b) to develop a shared situational awareness for large-scale cybersecurity incidents and crises; \n\n- (c) to assess the consequences and impact of relevant large-scale cybersecurity incidents and crises and propose possible mitigation measures; \n\n- (d) to coordinate the management of large-scale cybersecurity incidents and crises and support decision-making at political level in relation to such incidents and crises; \n\n- (e) to discuss, upon the request of a Member State concerned, national large-scale cybersecurity incident and crisis response plans referred to in Article 9(4). \n\n4. EU-CyCLONe shall adopt its rules of procedure. \n\n5. EU-CyCLONe shall report on a regular basis to the Cooperation Group on the management of large-scale cybersecurity incidents and crises, as well as trends, focusing in particular on their impact on essential and important entities. \n\n6. EU-CyCLONe shall cooperate with the CSIRTs network on the basis of agreed procedural arrangements provided for in Article 15(6). \n\n7. By 17 July 2024 and every 18 months thereafter, EU-CyCLONe shall submit to the European Parliament and to the Council a report assessing its work.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "nis2_dir_2022_2555"
+    ],
+    "relevant_chunk_ids": [
+      "nis2_dir_2022_2555:article:16"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "European cyber crisis liaison organisation network (EU-CyCLONe)",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q007",
+    "question": "Consultations obligations under elec_reg_2019_943",
+    "doc_id": "elec_reg_2019_943",
+    "reference_answer": "_Article 31_ \n\n## **Consultations** \n\n1. While preparing the proposals pursuant to the tasks referred to in Article 30(1), the ENTSO for Electricity shall conduct an extensive consultation process. The consultation process shall be structured in a way to enable the accommo­ dation of stakeholder comments before the final adoption of the proposal and in an open and transparent manner, involving all relevant stakeholders, and, in particular, the organisations representing such stakeholders, in accordance with the rules of procedure referred to in Article 29. That consultation shall also involve regulatory authorities and other national authorities, supply and generation undertakings, system users including customers, distribution system operators, including relevant industry associations, technical bodies and stakeholder platforms. It shall aim at identifying the views and proposals of all relevant parties during the decision-making process. \n\n2. All documents and minutes of meetings related to the consultations referred to in paragraph 1 shall be made public. \n\nOfficial Journal of the European Union \n\nL 158/94 \n\n14.6.2019 \n\nEN \n\n3. Before adopting the proposals referred to in Article 30(1) the ENTSO for Electricity shall indicate how the observations received during the consultation have been taken into consideration. It shall provide reasons where observations have not been taken into account.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_reg_2019_943"
+    ],
+    "relevant_chunk_ids": [
+      "elec_reg_2019_943:article:31"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Consultations",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q008",
+    "question": "Capacity calculation time-frames obligations under entso_cacm_2015_1222",
+    "doc_id": "entso_cacm_2015_1222",
+    "reference_answer": "_Article 14_ \n\n## **Capacity calculation time-frames** \n\n1. All TSOs shall calculate cross-zonal capacity for at least the following time-frames: \n\n- (a)  day-ahead, for the day-ahead market; \n\n- (b)  intraday, for the intraday market. \n\n2. For the day-ahead market time-frame, individual values for cross-zonal capacity for each day-ahead market time unit shall be calculated. For the intraday market time-frame, individual values for cross-zonal capacity for each remaining intraday market time unit shall be calculated. \n\n3. For the day-ahead market time-frame, the capacity calculation shall be based on the latest available information. The information update for the day-ahead market time-frame shall not start before 15:00 market time two days before the day of delivery. \n\n4. All TSOs in each capacity calculation region shall ensure that cross-zonal capacity is recalculated within the intraday market time-frame based on the latest available information. The frequency of this recalculation shall take into consideration efficiency and operational security.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_cacm_2015_1222"
+    ],
+    "relevant_chunk_ids": [
+      "entso_cacm_2015_1222:article:14"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Capacity calculation time-frames",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q009",
+    "question": "Exchange of balancing capacity obligations under entso_ebgl_2017_2195",
+    "doc_id": "entso_ebgl_2017_2195",
+    "reference_answer": "## _Article 33_ \n\n## **Exchange of balancing capacity** \n\n1. Two or more TSOs exchanging or mutually willing to exchange balancing capacity shall develop a proposal for the establishment of common and harmonised rules and processes for the exchange and procurement of balancing capacity while respecting the requirements set out in Article 32. \n\n2. Except in cases where the TSO-BSP model is applied pursuant to Article 35, the exchange of balancing capacity shall always be performed based on a TSO-TSO model whereby two or more TSOs establish a method for the common procurement of balancing capacity taking into account the available cross-zonal capacity and the operational limits defined in Chapters 1 and 2 of Part IV Title VIII of Regulation (EU) 2017/1485. \n\n3. All TSOs exchanging balancing capacity shall submit all balancing capacity bids from standard products to the capacity procurement optimisation function. TSOs shall not modify or withhold any balancing capacity bids and shall include them in the procurement process, except under conditions set out in Article 26 and Article 27. \n\n4. All TSOs exchanging balancing capacity shall ensure both the availability of cross-zonal capacity and that the operational security requirements set out in Regulation (EU) 2017/1485 are met, either by: \n\n- (a)  the methodology for calculating the probability of available cross-zonal capacity after intraday cross-zonal gate closure time pursuant to paragraph 6; \n\n- (b)  the methodologies for allocating cross-zonal capacity to the balancing timeframe pursuant to Chapter 2 of Title IV. \n\n5. Each TSO using the methodology for calculating the probability of available cross-zonal capacity after intraday cross-zonal gate closure time shall inform other TSOs in their LFC block of the risk of unavailability of reserve capacity in the scheduling area or areas of its control area that may affect the fulfilment of the requirements pursuant to Article 157(2)(b) of Regulation (EU) 2017/1485. \n\n6. TSOs exchanging balancing capacity for frequency restoration reserves and replacement reserves may develop a proposal for a methodology for calculating the probability of available cross-zonal capacity after intraday cross-zonal gate closure time. The methodology shall at least describe: \n\n- (a)  the procedures to notify to other TSOs in the LFC block; \n\n- (b)  the description of the process to perform the assessment for the relevant period for the exchange of balancing capacity; \n\nOfficial Journal of the European Union \n\nL 312/36 \n\n28.11.2017 \n\nEN \n\n- (c)  the method to assess the risk of unavailability of cross-zonal capacity due to planned and unplanned outages and due to congestions; \n\n- (d)  the method to assess the risk of insufficient reserve capacity due to unavailability of cross-zonal capacity; \n\n- (e)  the requirements for a fall-back solution in case of unavailability of cross-zonal capacity or insufficient reserve capacity; \n\n- (f)  the requirements for _ex-post_ review and monitoring of risks; \n\n- (g)  the rules in order to ensure the settlement pursuant to Title V. \n\n7. TSOs shall not increase the reliability margin calculated pursuant to Regulation (EU) 2015/1222 due to the exchange of balancing capacity for frequency restoration reserves and replacement reserves.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ebgl_2017_2195"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ebgl_2017_2195:article:33"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Exchange of balancing capacity",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q010",
+    "question": "Transposition obligations under eprivacy_dir_2002_58",
+    "doc_id": "eprivacy_dir_2002_58",
+    "reference_answer": "_Article 17_ \n\n1. Member States may adopt legislative measures to restrict the scope of the rights and obligations provided for in Article 5, Article 6, Article 8(1), (2), (3) and (4), and Article 9 of this \n\n> ([1] ) OJ L 204, 21.7.1998, p. 37. Directive as amended by Directive 98/ 48/EC (OJ L 217, 5.8.1998, p. 18). \n\n> ([2] ) OJ L 36, 7.2.1987, p. 31. Decision as last amended by the 1994 Act of Accession. \n\n## **Transposition** \n\n1. Before 31 October 2003 Member States shall bring into force the provisions necessary to comply with this Directive. They shall forthwith inform the Commission thereof. \n\nOfficial Journal of the European Communities \n\nL 201/47 \n\n31.7.2002 EN \n\nWhen Member States adopt those provisions, they shall contain a reference to this Directive or be accompanied by such a reference on the occasion of their official publication. The methods of making such reference shall be laid down by the Member States. \n\n2. Member States shall communicate to the Commission the text of the provisions of national law which they adopt in the field governed by this Directive and of any subsequent amendments to those provisions.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "eprivacy_dir_2002_58"
+    ],
+    "relevant_chunk_ids": [
+      "eprivacy_dir_2002_58:article:17"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Transposition",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q011",
+    "question": "Transitional measures obligations under eidas_2014_910",
+    "doc_id": "eidas_2014_910",
+    "reference_answer": "## _Article 51_ \n\n## **Transitional measures** \n\n1. Secure signature creation devices of which the conformity has been determined in accordance with Article 3(4) of Directive 1999/93/EC shall be considered as qualified electronic signature creation devices under this Regulation. \n\n2. Qualified certificates issued to natural persons under Directive 1999/93/EC shall be considered as qualified certificates for electronic signatures under this Regulation until they expire. \n\n3. A certification-service-provider issuing qualified certificates under Directive 1999/93/EC shall submit a conformity assessment report to the supervisory body as soon as possible but not later than 1 July 2017. Until the submission of such a conformity assessment report and the completion of its assessment by the supervisory body, that certificationservice-provider shall be considered as qualified trust service provider under this Regulation. \n\n4. If a certification-service-provider issuing qualified certificates under Directive 1999/93/EC does not submit a conformity assessment report to the supervisory body within the time limit referred to in paragraph 3, that certifi­ cation-service-provider shall not be considered as qualified trust service provider under this Regulation from 2 July 2017.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "eidas_2014_910"
+    ],
+    "relevant_chunk_ids": [
+      "eidas_2014_910:article:51"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Transitional measures",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q012",
+    "question": "Cooperation with DSOs obligations under entso_ebgl_2017_2195",
+    "doc_id": "entso_ebgl_2017_2195",
+    "reference_answer": "## _Article 15_ \n\n## **Cooperation with DSOs** \n\n1. DSOs, TSOs, balancing service providers and balance responsible parties shall cooperate in order to ensure efficient and effective balancing. \n\n2. Each DSO shall provide, in due time, all necessary information in order to perform the imbalance settlement to the connecting TSO in accordance with the terms and conditions related to balancing pursuant to Article 18. \n\n3. Each TSO may, together with the reserve connecting DSOs within the TSO's control area, jointly elaborate a methodology for allocating costs resulting from actions of DSOs pursuant to paragraphs 4 and 5 of Article 182 of Regulation (EU) 2017/1485. The methodology shall provide for a fair allocation of costs taking into account the respon­ sibilities of the parties involved. \n\n4. DSOs shall report to the connecting TSO any limits defined pursuant to paragraphs 4 and 5 of Article 182 of Regulation (EU) 2017/1485 that could affect the requirements set out in this Regulation.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ebgl_2017_2195"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ebgl_2017_2195:article:15"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Cooperation with DSOs",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q013",
+    "question": "Reporting of national practices obligations under metering_data_2023_1162",
+    "doc_id": "metering_data_2023_1162",
+    "reference_answer": "_Article 10_ \n\n## **Reporting of national practices** \n\n1. In order to ensure the transparency and non-discrimination of national procedures for access to data, in line with Article 23 of the Directive (EU) 2019/944, Member States shall \n\n- (a) carry out and keep up to date a mapping of national practices at national level that also includes a detailed description and explanation of how the procedural steps of Tables III.1 to III.6 of the Annex of this Regulation are performed setting out which steps, if any, have been combined, and the order in which the steps are carried out; and \n\n- (b) report to the Commission the mapping of national practices referred to in paragraph (a) which shall be published in a publicly accessible repository to be established pursuant Article 12. \n\n2. The reporting shall include information on the national implementation of the reference model and of the various roles, information exchanges, and procedures. \n\n3. This reporting shall take into account the guidance developed by the Commission referred to in Article 13. \n\n4. Member States shall provide the reporting of national practices referred to in paragraph 1 to the Commission no later than on 5 July 2025. \n\n5. If a Member State has transitioned to a new national data management system before 5 January 2025, the reporting may be limited to the new arrangements provided that this system will cover over 90 % of final customers by 5 July 2026.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "metering_data_2023_1162"
+    ],
+    "relevant_chunk_ids": [
+      "metering_data_2023_1162:article:10"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Reporting of national practices",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q014",
+    "question": "Monitoring and reporting obligations under elec_reg_2019_943",
+    "doc_id": "elec_reg_2019_943",
+    "reference_answer": "## _Article 46_ \n\n## **Monitoring and reporting** \n\n1. Regional coordination centres shall establish a process for the continuous monitoring of at least: \n\n- (a)  their operational performance; \n\n- (b) the coordinated actions and recommendations issued, the extent to which the coordinated actions and recommen­ dations have been implemented by the transmission system operators and the outcome achieved; \n\n- (c)  the effectiveness and efficiency of each of the tasks for which they are responsible and, where applicable, the rotation of those tasks. \n\n2. Regional coordination centres shall account for their costs in a transparent manner and report them to ACER and to the regulatory authorities in the system operation region. \n\n3. Regional coordination centres shall submit an annual report on the outcome of the monitoring provided for in paragraph 1 and information on their performance to the ENTSO for Electricity, ACER, the regulatory authorities in the system operation region and the Electricity Coordination Group. \n\n4. Regional coordination centres shall report any shortcomings that they identify in the monitoring process under paragraph 1 to the ENTSO for Electricity, the regulatory authorities in the system operation region, ACER and the other competent authorities of Member States responsible for the prevention and management of crisis situations. On the basis of that report, the relevant regulatory authorities of the system operation region may propose measures to address the shortcomings to the regional coordination centres. \n\n5. Without prejudice to the need to protect security and the confidentiality of commercially sensitive information, regional coordination centres shall make public the reports referred to in paragraphs 3 and 4.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_reg_2019_943"
+    ],
+    "relevant_chunk_ids": [
+      "elec_reg_2019_943:article:46"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Monitoring and reporting",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q015",
+    "question": "General provisions obligations under entso_ncrfg_2016_631",
+    "doc_id": "entso_ncrfg_2016_631",
+    "reference_answer": "_Article 29_ \n\n## **General provisions** \n\n1. The power-generating facility owner shall demonstrate to the relevant system operator that it has complied with the requirements set out in Title II of this Regulation by completing successfully the operational notification procedure for connection of each power-generating module described in Articles 30 to 37. \n\nOfficial Journal of the European Union \n\nL 112/43 \n\n27.4.2016 \n\nEN \n\n2. The relevant system operator shall clarify and make publicly available the details of the operational notification procedure.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ncrfg_2016_631"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ncrfg_2016_631:article:29"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "General provisions",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q016",
+    "question": "National cyber crisis management frameworks obligations under nis2_dir_2022_2555",
+    "doc_id": "nis2_dir_2022_2555",
+    "reference_answer": "## _Article 9_ \n\n## **National cyber crisis management frameworks** \n\n1. Each Member State shall designate or establish one or more competent authorities responsible for the management of large-scale cybersecurity incidents and crises (cyber crisis management authorities). Member States shall ensure that those authorities have adequate resources to carry out, in an effective and efficient manner, the tasks assigned to them. Member States shall ensure coherence with the existing frameworks for general national crisis management. \n\nOfficial Journal of the European Union \n\nL 333/117 \n\nEN \n\n27.12.2022 \n\n2. Where a Member State designates or establishes more than one cyber crisis management authority pursuant to paragraph 1, it shall clearly indicate which of those authorities is to serve as the coordinator for the management of largescale cybersecurity incidents and crises. \n\n3. Each Member State shall identify capabilities, assets and procedures that can be deployed in the case of a crisis for the purposes of this Directive. \n\n4. Each Member State shall adopt a national large-scale cybersecurity incident and crisis response plan where the objectives of and arrangements for the management of large-scale cybersecurity incidents and crises are set out. That plan shall lay down, in particular: \n\n(a) the objectives of national preparedness measures and activities; \n\n- (b) the tasks and responsibilities of the cyber crisis management authorities; \n\n- (c) the cyber crisis management procedures, including their integration into the general national crisis management framework and information exchange channels; \n\n- (d) national preparedness measures, including exercises and training activities; \n\n- (e) the relevant public and private stakeholders and infrastructure involved; \n\n- (f) national procedures and arrangements between relevant national authorities and bodies to ensure the Member State’s effective participation in and support of the coordinated management of large-scale cybersecurity incidents and crises at Union level. \n\n5. Within three months of the designation or establishment of the cyber crisis management authority referred to in paragraph 1, each Member State shall notify the Commission of the identity of its authority and of any subsequent changes thereto. Member States shall submit to the Commission and to the European cyber crisis liaison organisation network (EU-CyCLONe) relevant information relating to the requirements of paragraph 4 about their national large-scale cybersecurity incident and crisis response plans within three months of the adoption of those plans. Member States may exclude information where and to the extent that such exclusion is necessary for their national security.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "nis2_dir_2022_2555"
+    ],
+    "relevant_chunk_ids": [
+      "nis2_dir_2022_2555:article:9"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "National cyber crisis management frameworks",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q017",
+    "question": "What does 'ICT third-party service provider' mean in dora_2022_2554?",
+    "doc_id": "dora_2022_2554",
+    "reference_answer": "## _Article 48_ \n\n## **Cooperation between authorities** \n\n1. Competent authorities shall cooperate closely among themselves and, where applicable, with the Lead Overseer. \n\n2. Competent authorities and the Lead Overseer shall, in a timely manner, mutually exchange all relevant information concerning critical ICT third-party service providers which is necessary for them to carry out their respective duties under this Regulation, in particular in relation to identified risks, approaches and measures taken as part of the Lead Overseer’s oversight tasks.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "dora_2022_2554"
+    ],
+    "relevant_chunk_ids": [
+      "dora_2022_2554:article:48"
+    ],
+    "relevant_entities": [
+      "ICT third-party service provider"
+    ],
+    "relevant_relationships": [],
+    "category": "term",
+    "difficulty": "medium",
+    "term": "ICT third-party service provider",
+    "article_title": null,
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": true
+    }
+  },
+  {
+    "query_id": "q018",
+    "question": "Fundamental rights impact assessment for high-risk AI systems obligations under eu_ai_act_2024_1689",
+    "doc_id": "eu_ai_act_2024_1689",
+    "reference_answer": "## _Article 27_ \n\n## **Fundamental rights impact assessment for high-risk AI systems** \n\n1. Prior to deploying a high-risk AI system referred to in Article 6(2), with the exception of high-risk AI systems intended to be used in the area listed in point 2 of Annex III, deployers that are bodies governed by public law, or are private entities providing public services, and deployers of high-risk AI systems referred to in points 5 (b) and (c) of Annex III, shall perform an assessment of the impact on fundamental rights that the use of such system may produce. For that purpose, deployers shall perform an assessment consisting of: \n\n- (a) a description of the deployer’s processes in which the high-risk AI system will be used in line with its intended purpose; \n\n- (b) a description of the period of time within which, and the frequency with which, each high-risk AI system is intended to be used; \n\n- (c) the categories of natural persons and groups likely to be affected by its use in the specific context; \n\n- (d) the specific risks of harm likely to have an impact on the categories of natural persons or groups of persons identified pursuant to point (c) of this paragraph, taking into account the information given by the provider pursuant to Article 13; \n\n- (e) a description of the implementation of human oversight measures, according to the instructions for use; \n\n- (f) the measures to be taken in the case of the materialisation of those risks, including the arrangements for internal governance and complaint mechanisms. \n\nELI: http://data.europa.eu/eli/reg/2024/1689/oj \n\n69/144 \n\nEN \n\nOJ L, 12.7.2024 \n\n2. The obligation laid down in paragraph 1 applies to the first use of the high-risk AI system. The deployer may, in similar cases, rely on previously conducted fundamental rights impact assessments or existing impact assessments carried out by provider. If, during the use of the high-risk AI system, the deployer considers that any of the elements listed in paragraph 1 has changed or is no longer up to date, the deployer shall take the necessary steps to update the information. \n\n3. Once the assessment referred to in paragraph 1 of this Article has been performed, the deployer shall notify the market surveillance authority of its results, submitting the filled-out template referred to in paragraph 5 of this Article as part of the notification. In the case referred to in Article 46(1), deployers may be exempt from that obligation to notify. \n\n4. If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the fundamental rights impact assessment referred to in paragraph 1 of this Article shall complement that data protection impact assessment. \n\n5. The AI Office shall develop a template for a questionnaire, including through an automated tool, to facilitate deployers in complying with their obligations under this Article in a simplified manner. \n\n## _SECTION 4_ \n\n## _**Notifying authorities and notified bodies**_",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "eu_ai_act_2024_1689"
+    ],
+    "relevant_chunk_ids": [
+      "eu_ai_act_2024_1689:article:27"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Fundamental rights impact assessment for high-risk AI systems",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q019",
+    "question": "Compliance with the network codes and guidelines obligations under elec_dir_2019_944",
+    "doc_id": "elec_dir_2019_944",
+    "reference_answer": "## _Article 63_ \n\n## **Compliance with the network codes and guidelines** \n\n1. Any regulatory authority and the Commission may request the opinion of ACER on the compliance of a decision taken by a regulatory authority with the network codes and guidelines referred to in this Directive or in Chapter VII of Regulation (EU) 2019/943. \n\n2. ACER shall provide its opinion to the regulatory authority which has requested it or to the Commission, respectively, and to the regulatory authority which has taken the decision in question within three months of the date of receipt of the request. \n\n3. Where the regulatory authority which has taken the decision does not comply with ACER's opinion within four months of the date of receipt of that opinion, ACER shall inform the Commission accordingly. \n\n4. Any regulatory authority may inform the Commission where it considers that a decision relevant for cross-border trade taken by another regulatory authority does not comply with the network codes and guidelines referred to in this Directive or in Chapter VII of Regulation (EU) 2019/943 within two months of the date of that decision. \n\n5. Where the Commission, within two months of having been informed by ACER in accordance with paragraph 3, or by a regulatory authority in accordance with paragraph 4, or, on its own initiative, within three months of the date of the decision, finds that the decision of a regulatory authority raises serious doubts as to its compatibility with the network codes and guidelines referred to in this Directive or in Chapter VII of Regulation (EU) 2019/943, the Commission may decide to examine the case further. In such a case, it shall invite the regulatory authority and the parties to the proceedings before the regulatory authority to submit observations. \n\nOfficial Journal of the European Union \n\nL 158/187 \n\n14.6.2019 \n\nEN \n\n6. Where the Commission takes a decision to examine the case further, it shall, within four months of the date of such decision, issue a final decision: \n\n- (a)  not to raise objections against the decision of the regulatory authority; or \n\n- (b)  to require the regulatory authority concerned to withdraw its decision on the basis that network codes and guidelines have not been complied with. \n\n7. Where the Commission has not taken a decision to examine the case further or a final decision within the timelimits set in paragraphs 5 and 6 respectively, it shall be deemed not to have raised objections to the decision of the regulatory authority. \n\n8. The regulatory authority shall comply with the Commission decision requiring it to withdraw its decision within two months and shall inform the Commission accordingly. \n\n9. The Commission is empowered to adopt delegated acts in accordance with Article 67 supplementing this Directive by establishing guidelines setting out the details of the procedure to be followed for the application of this Article.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_dir_2019_944"
+    ],
+    "relevant_chunk_ids": [
+      "elec_dir_2019_944:article:63"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Compliance with the network codes and guidelines",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q020",
+    "question": "Compensation in cases of an exceptional need obligations under data_act_2023_2854",
+    "doc_id": "data_act_2023_2854",
+    "reference_answer": "## _Article 20_ \n\n## **Compensation in cases of an exceptional need** \n\n1. Data holders other than microenterprises and small enterprises shall make available data necessary to respond to a public emergency pursuant to Article 15(1), point (a), free of charge. The public sector body, the Commission, the European Central Bank or the Union body that has received data shall provide public acknowledgement to the data holder if requested by the data holder. \n\n2. The data holder shall be entitled to fair compensation for making data available in compliance with a request made pursuant to Article 15(1), point (b). Such compensation shall cover the technical and organisational costs incurred to comply with the request including, where applicable, the costs of anonymisation, pseudonymisation, aggregation and of technical adaptation, and a reasonable margin. Upon request of the public sector body, the Commission, the European Central Bank or the Union body, the data holder shall provide information on the basis for the calculation of the costs and the reasonable margin. \n\n3. Paragraph 2 shall also apply where a microenterprise and small enterprise claims compensation for making data available. \n\n4. Data holders shall not be entitled to compensation for making data available in compliance with a request made pursuant to Article 15(1), point (b), where the specific task carried out in the public interest is the production of official statistics and where the purchase of data is not allowed by national law. Member States shall notify the Commission where the purchase of data for the production of official statistics is not allowed by national law. \n\n5. Where the public sector body, the Commission, the European Central Bank or the Union body disagrees with the level of compensation requested by the data holder, they may lodge a complaint with the competent authority designated pursuant to Article 37 of the Member State where the data holder is established.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "data_act_2023_2854"
+    ],
+    "relevant_chunk_ids": [
+      "data_act_2023_2854:article:20"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Compensation in cases of an exceptional need",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q021",
+    "question": "Withdrawal of the authorisation obligations under mica_2023_1114",
+    "doc_id": "mica_2023_1114",
+    "reference_answer": "## _Article 24_ \n\n## **Withdrawal of the authorisation** \n\n1. Competent authorities shall withdraw the authorisation of an issuer of an asset-referenced token in any of the following situations: \n\n- (a) the issuer has ceased to engage in business for six consecutive months, or has not used its authorisation for 12 consecutive months; \n\n- (b) the issuer has obtained its authorisation by irregular means, such as by making false statements in the application for authorisation referred to in Article 18 or in any crypto-asset white paper modified in accordance with Article 25; \n\n- (c) the issuer no longer meets the conditions under which the authorisation was granted; \n\n- (d) the issuer has seriously infringed the provisions of this Title; \n\n- (e) the issuer has been subject to a redemption plan; \n\n- (f) the issuer has expressly renounced its authorisation or has decided to cease operations; \n\n- (g) the issuer’s activity poses a serious threat to market integrity, financial stability, the smooth operation of payment systems or exposes the issuer or the sector to serious risks of money laundering and terrorist financing. \n\nThe issuer of the asset-referenced token shall notify its competent authority of any of the situations referred to in the first subparagraph, points (e) and (f). \n\n2. Competent authorities shall also withdraw the authorisation of an issuer of an asset-referenced token when the ECB or, where applicable, the central bank referred to in Article 20(4), issues an opinion that the asset-referenced token poses a serious threat to the smooth operation of payment systems, monetary policy transmission or monetary sovereignty. \n\n3. Competent authorities shall limit the amount of an asset-referenced token to be issued or impose a minimum denomination amount in respect of the asset-referenced token when the ECB or, where applicable, the central bank referred to in Article 20(4), issues an opinion that the asset-referenced token poses a threat to the smooth operation of payment systems, monetary policy transmission or monetary sovereignty, and specify the applicable limit or minimum denomination amount. \n\n4. The relevant competent authorities shall notify the competent authority of an issuer of an asset-referenced token, without delay, of the following situations: \n\n- (a) a third-party entity as referred to in Article 34(5), first subparagraph, point (h), of this Regulation has lost its authorisation as a credit institution as referred to in Article 8 of Directive 2013/36/EU, as a crypto-asset service provider as referred to in Article 59 of this Regulation, as a payment institution, or as an electronic money institution; \n\n- (b) the members of the issuer’s management body or shareholders or members, whether direct or indirect, that have qualifying holdings in the issuer have infringed the provisions of national law transposing Directive (EU) 2015/849. \n\n5. Competent authorities shall withdraw the authorisation of an issuer of an asset-referenced token where they are of the opinion that the situations referred to in paragraph 4 of this Article affect the good repute of the members of the management body of that issuer or the good repute of any shareholders or members, whether direct or indirect, that have qualifying holdings in the issuer, or if there is an indication of a failure of the governance arrangements or internal control mechanisms as referred to in Article 34. \n\nWhen the authorisation is withdrawn, the issuer of the asset-referenced token shall implement the procedure under Article 47. \n\n6. Competent authorities shall, within two working days of withdrawing authorisation, communicate to ESMA the withdrawal of the authorisation of the issuer of the asset-referenced token. ESMA shall make the information on such withdrawal available in the register referred to in Article 109 without undue delay. \n\nOfficial Journal of the European Union \n\nL 150/86 \n\nEN \n\n9.6.2023",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "mica_2023_1114"
+    ],
+    "relevant_chunk_ids": [
+      "mica_2023_1114:article:24"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Withdrawal of the authorisation",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q022",
+    "question": "Proposal for regional operational security coordination obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 76_ \n\n## **Proposal for regional operational security coordination** \n\n1. By 3 months after the approval of the methodology for coordinating operational security analysis in Article 75(1), all TSOs of each capacity calculation region shall jointly develop a proposal for common provisions for regional operational security coordination, to be applied by the regional security coordinators and the TSOs of the capacity calculation region. The proposal shall respect the methodologies for coordinating operational security analysis developed in accordance with Article 75(1) and complement where necessary the methodologies developed in accordance with Articles 35 and 74 of Regulation (EU) 2015/1222. The proposal shall determine: \n\n- (a)  conditions and frequency of intraday coordination of operational security analysis and updates to the common grid model by the regional security coordinator; \n\n- (b)  the methodology for the preparation of remedial actions managed in a coordinated way, considering their crossborder relevance as determined in accordance with Article 35 of Regulation (EU) 2015/1222, taking into account the requirements in Articles 20 to 23 and determining at least: \n\n   - (i)  the procedure for exchanging the information of the available remedial actions, between relevant TSOs and the regional security coordinator; \n\n   - (ii)  the classification of constraints and the remedial actions in accordance with Article 22; \n\n   - (iii)  the identification of the most effective and economically efficient remedial actions in case of operational security violations referred to in Article 22; \n\n   - (iv)  the preparation and activation of remedial actions in accordance with Article 23(2); \n\n   - (v)  the sharing of the costs of remedial actions referred to in Article 22, complementing where necessary the common methodology developed in accordance with Article 74 of Regulation (EU) 2015/1222. As a general principle, costs of non-cross-border relevant congestions shall be borne by the TSO responsible for the given control area and costs of relieving cross-border-relevant congestions shall be covered by TSOs responsible for the control areas in proportion to the aggravating impact of energy exchange between given control areas on the congested grid element. \n\n2. In determining whether congestion have cross-border relevance, the TSOs shall take into account the congestion that would appear in the absence of energy exchanges between control areas.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:76"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Proposal for regional operational security coordination",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q023",
+    "question": "Use of cross-zonal capacity by balancing service providers obligations under entso_ebgl_2017_2195",
+    "doc_id": "entso_ebgl_2017_2195",
+    "reference_answer": "## _Article 43_ \n\n## **Use of cross-zonal capacity by balancing service providers** \n\n1. Balancing service providers which have a contract for balancing capacity with a TSO on the basis of a TSO-BSP model pursuant to Article 35 shall have the right to use cross-zonal capacity for the exchange of balancing capacity if they are holders of physical transmission rights. \n\n2. Balancing service providers which use cross-zonal capacity for the exchange of balancing capacity on the basis of a TSO-BSP model pursuant to Article 35 shall nominate their physical transmission rights for the exchange of balancing capacity to the concerned TSOs. Such physical transmission rights shall provide the right to their holders to nominate the exchange of balancing energy to the concerned TSOs and shall therefore be excluded from the application of the UIOSI principle. \n\n3. Cross-zonal capacity allocated for the exchange of balancing capacity in accordance with paragraph 2 shall be included as already allocated cross-zonal capacity in the calculations of cross-zonal capacity. \n\nOfficial Journal of the European Union \n\nL 312/42 \n\n28.11.2017 \n\nEN \n\nTITLE V \n\n## **SETTLEMENT** \n\n_CHAPTER 1_ \n\n## _**Settlement principles**_",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ebgl_2017_2195"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ebgl_2017_2195:article:43"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Use of cross-zonal capacity by balancing service providers",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q024",
+    "question": "Preparation, activation and coordination of remedial actions obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 23_ \n\n## **Preparation, activation and coordination of remedial actions** \n\n1. Each TSO shall prepare and activate remedial actions in accordance with the criteria set out in Article 21(2) to prevent the system state from deteriorating on the basis of the following elements: \n\n- (a)  the monitoring and determination of system states in accordance with Article 19; \n\n- (b)  the contingency analysis in real-time operation in accordance with Article 34; and \n\n- (c)  the contingency analysis in operational planning in accordance with Article 72. \n\n2. When preparing and activating a remedial action, including redispatching or countertrading pursuant to Articles 25 and 35 of Regulation (EU) 2015/1222, or a procedure of a TSO's system defence plan which affects other TSOs, the relevant TSO shall assess, in coordination with the TSOs concerned, the impact of such remedial action or measure within and outside of its control area, in accordance with Article 75(1), Article 76(1)(b) and Article 78(1), (2) and (4) and shall provide the TSOs concerned with the information about this impact. \n\n3. When preparing and activating remedial actions which have an impact on the transmission-connected SGUs and DSOs, each TSO shall, if its transmission system is in normal or alert state, assess the impact of such remedial actions in coordination with the affected SGUs and DSOs and select remedial actions that contribute to maintaining normal state and secure operation of all involved parties. Each affected SGU and DSO shall provide to the TSO all necessary information for this coordination. \n\nOfficial Journal of the European Union \n\nL 220/25 \n\n25.8.2017 \n\nEN \n\n4. When preparing and activating remedial actions each TSO shall, if its transmission system is not in normal or alert state, coordinate to the extent possible such remedial actions with the affected transmission-connected SGUs and DSOs to maintain the operational security and the integrity of the transmission system. \n\nWhen a TSO activates a remedial action each impacted transmission-connected significant grid user and DSO shall execute the instructions given by the TSO \n\n5. Where constraints have only consequences on the local state within the TSO's control area and the operational security violation does not need to be managed in a coordinated way, the TSO responsible for its management may decide not to activate remedial actions with costs to relieve them.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:23"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Preparation, activation and coordination of remedial actions",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q025",
+    "question": "Ownership of energy storage facilities by distribution system operators obligations under elec_dir_2019_944",
+    "doc_id": "elec_dir_2019_944",
+    "reference_answer": "## _Article 36_ \n\n## **Ownership of energy storage facilities by distribution system operators** \n\n1. Distribution system operators shall not own, develop, manage or operate energy storage facilities. \n\n2. By way of derogation from paragraph 1, Member States may allow distribution system operators to own, develop, manage or operate energy storage facilities, where they are fully integrated network components and the regulatory authority has granted its approval, or where all of the following conditions are fulfilled: \n\n- (a)  other parties, following an open, transparent and non-discriminatory tendering procedure that is subject to review and approval by the regulatory authority, have not been awarded a right to own, develop, manage or operate such facilities, or could not deliver those services at a reasonable cost and in a timely manner; \n\n- (b)  such facilities are necessary for the distribution system operators to fulfil their obligations under this Directive for the efficient, reliable and secure operation of the distribution system and the facilities are not used to buy or sell electricity in the electricity markets; and \n\n- (c)  the regulatory authority has assessed the necessity of such a derogation and has carried out an assessment of the tendering procedure, including the conditions of the tendering procedure, and has granted its approval. \n\nThe regulatory authority may draw up guidelines or procurement clauses to help distribution system operators ensure a fair tendering procedure. \n\n3. The regulatory authorities shall perform, at regular intervals or at least every five years, a public consultation on the existing energy storage facilities in order to assess the potential availability and interest in investing in such facilities. Where the public consultation, as assessed by the regulatory authority, indicates that third parties are able to own, develop, operate or manage such facilities in a cost-effective manner, the regulatory authority shall ensure that the distribution system operators' activities in this regard are phased out within 18 months. As part of the conditions of that procedure, regulatory authorities may allow the distribution system operators to receive reasonable compensation, in particular to recover the residual value of their investment in the energy storage facilities. \n\n4. Paragraph 3 shall not apply to fully integrated network components or for the usual depreciation period of new battery storage facilities with a final investment decision until 4 July 2019, provided that such battery storage facilities are: \n\n- (a)  connected to the grid at the latest two years thereafter; \n\n- (b)  integrated into the distribution system; \n\nOfficial Journal of the European Union \n\nL 158/163 \n\n14.6.2019 EN \n\n- (c)  used only for the reactive instantaneous restoration of network security in the case of network contingencies where such restoration measure starts immediately and ends when regular re-dispatch can solve the issue; and \n\n- (d)  not used to buy or sell electricity in the electricity markets, including balancing.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_dir_2019_944"
+    ],
+    "relevant_chunk_ids": [
+      "elec_dir_2019_944:article:36"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Ownership of energy storage facilities by distribution system operators",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q026",
+    "question": "Coordinated vulnerability disclosure and a European vulnerability database obligations under nis2_dir_2022_2555",
+    "doc_id": "nis2_dir_2022_2555",
+    "reference_answer": "## _Article 12_ \n\n## **Coordinated vulnerability disclosure and a European vulnerability database** \n\n1. Each Member State shall designate one of its CSIRTs as a coordinator for the purposes of coordinated vulnerability disclosure. The CSIRT designated as coordinator shall act as a trusted intermediary, facilitating, where necessary, the interaction between the natural or legal person reporting a vulnerability and the manufacturer or provider of the potentially vulnerable ICT products or ICT services, upon the request of either party. The tasks of the CSIRT designated as coordinator shall include: \n\n- (a) identifying and contacting the entities concerned; \n\n- (b) assisting the natural or legal persons reporting a vulnerability; and \n\n- (c) negotiating disclosure timelines and managing vulnerabilities that affect multiple entities. \n\nMember States shall ensure that natural or legal persons are able to report, anonymously where they so request, a vulnerability to the CSIRT designated as coordinator. The CSIRT designated as coordinator shall ensure that diligent follow-up action is carried out with regard to the reported vulnerability and shall ensure the anonymity of the natural or legal person reporting the vulnerability. Where a reported vulnerability could have a significant impact on entities in more than one Member State, the CSIRT designated as coordinator of each Member State concerned shall, where appropriate, cooperate with other CSIRTs designated as coordinators within the CSIRTs network. \n\nOfficial Journal of the European Union \n\nL 333/120 \n\nEN \n\n27.12.2022 \n\n2. ENISA shall develop and maintain, after consulting the Cooperation Group, a European vulnerability database. To that end, ENISA shall establish and maintain the appropriate information systems, policies and procedures, and shall adopt the necessary technical and organisational measures to ensure the security and integrity of the European vulnerability database, with a view in particular to enabling entities, regardless of whether they fall within the scope of this Directive, and their suppliers of network and information systems, to disclose and register, on a voluntary basis, publicly known vulnerabilities in ICT products or ICT services. All stakeholders shall be provided access to the information about the vulnerabilities contained in the European vulnerability database. That database shall include: \n\n## (a) information describing the vulnerability; \n\n- (b) the affected ICT products or ICT services and the severity of the vulnerability in terms of the circumstances under which it may be exploited; \n\n- (c) the availability of related patches and, in the absence of available patches, guidance provided by the competent authorities or the CSIRTs addressed to users of vulnerable ICT products and ICT services as to how the risks resulting from disclosed vulnerabilities can be mitigated.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "nis2_dir_2022_2555"
+    ],
+    "relevant_chunk_ids": [
+      "nis2_dir_2022_2555:article:12"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Coordinated vulnerability disclosure and a European vulnerability database",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q027",
+    "question": "Capacity calculation methodology obligations under entso_cacm_2015_1222",
+    "doc_id": "entso_cacm_2015_1222",
+    "reference_answer": "## _Article 21_ \n\n## **Capacity calculation methodology** \n\n1. The proposal for a common capacity calculation methodology for a capacity calculation region determined in accordance with Article 20(2) shall include at least the following items for each capacity calculation time-frame: \n\n- (a)  methodologies for the calculation of the inputs to capacity calculation, which shall include the following parameters: \n\n   - (i)  a methodology for determining the reliability margin in accordance with Article 22; \n\n   - (ii)  the methodologies for determining operational security limits, contingencies relevant to capacity calculation and allocation constraints that may be applied in accordance with Article 23; \n\n   - (iii)  the methodology for determining the generation shift keys in accordance with Article 24; \n\n   - (iv)  the methodology for determining remedial actions to be considered in capacity calculation in accordance with Article 25. \n\n- (b)  a detailed description of the capacity calculation approach which shall include the following: \n\n   - (i) a mathematical description of the applied capacity calculation approach with different capacity calculation inputs; \n\n   - (ii)  rules for avoiding undue discrimination between internal and cross-zonal exchanges to ensure compliance with point 1.7 of Annex I to Regulation (EC) No 714/2009; \n\n   - (iii)  rules for taking into account, where appropriate, previously allocated cross-zonal capacity; \n\n   - (iv)  rules on the adjustment of power flows on critical network elements or of cross-zonal capacity due to remedial actions in accordance with Article 25; \n\n   - (v)  for the flow-based approach, a mathematical description of the calculation of power transfer distribution factors and of the calculation of available margins on critical network elements; \n\n   - (vi)  for the coordinated net transmission capacity approach, the rules for calculating cross-zonal capacity, including the rules for efficiently sharing the power flow capabilities of critical network elements among different bidding zone borders; \n\n   - (vii)  where the power flows on critical network elements are influenced by cross-zonal power exchanges in different capacity calculation regions, the rules for sharing the power flow capabilities of critical network elements among different capacity calculation regions in order to accommodate these flows. \n\n- (c)  a methodology for the validation of cross-zonal capacity in accordance with Article 26. \n\nOfficial Journal of the European Union \n\nL 197/45 \n\n25.7.2015 \n\nEN \n\n2. For the intraday capacity calculation time-frame, the capacity calculation methodology shall also state the frequency at which capacity will be reassessed in accordance with Article 14(4), giving reasons for the chosen frequency. \n\n3. The capacity calculation methodology shall include a fallback procedure for the case where the initial capacity calculation does not lead to any results. \n\n4. All TSOs in each capacity calculation region shall, as far as possible, use harmonised capacity calculation inputs. By 31 December 2020, all regions shall use a harmonised capacity calculation methodology which shall in particular provide for a harmonised capacity calculation methodology for the flow-based and for the coordinated net transmission capacity approach. The harmonisation of capacity calculation methodology shall be subject to an efficiency assessment concerning the harmonisation of the flow-based methodologies and the coordinated net transmission capacity methodologies that provide for the same level of operational security. All TSOs shall submit the assessment with a proposal for the transition towards a harmonised capacity calculation methodology to all regulatory authorities within 12 months after at least two capacity calculation regions have implemented common capacity calculation methodology in accordance with Article 20(5).",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_cacm_2015_1222"
+    ],
+    "relevant_chunk_ids": [
+      "entso_cacm_2015_1222:article:21"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Capacity calculation methodology",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q028",
+    "question": "RR minimum technical requirements obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 161_ \n\n## **RR minimum technical requirements** \n\n1. RR providing units and RR providing groups shall comply with the following minimum technical requirements: \n\n- (a)  connection to only one reserve connecting TSO; \n\n- (b)  RR activation according to the setpoint received from the reserve instructing TSO; \n\n- (c)  the reserve instructing TSO shall be the reserve connecting TSO or a TSO that shall be designated by the reserve connecting TSO in the RR exchange agreement pursuant to Article 165(3) or 171(4); \n\n- (d)  activation of complete reserve capacity on RR within the activation time defined by the instructing TSO; \n\n- (e)  de-activation of RR according to the setpoint received from the reserve instructing TSO; \n\n- (f)  a RR provider shall ensure that the RR activation of the RR providing units within a reserve providing group can be monitored. For that purpose, the RR provider shall be capable of supplying to the reserve connecting TSO and the reserve instructing TSO real-time measurements of the connection point or another point of interaction agreed with the reserve connecting TSO concerning: \n\n   - (i)  the time-stamped scheduled active power output, for each RR providing unit and group and for each power generating module or demand unit of a RR providing group with a maximum active power output larger than or equal to 1,5 MW; \n\n   - (ii)  the time-stamped instantaneous active power, for each RR providing unit and group, and for each power generating module or demand unit of a RR providing group with a maximum active power output larger than or equal to 1,5 MW; \n\nOfficial Journal of the European Union \n\nL 220/100 \n\n25.8.2017 \n\nEN \n\n- (g)  fulfilment of the RR availability requirements. \n\n2. All TSOs of a LFC block shall specify RR availability requirements and requirements on the control quality of RR providing units and RR providing groups in the LFC block operational agreement. \n\n3. The reserve connecting TSO shall adopt the technical requirements for the connection of RR providing units and RR providing groups to ensure the safe and secure delivery of RR in the prequalification process description. \n\n4. Each RR provider shall: \n\n- (a)  ensure that its RR providing units and RR providing groups fulfil the RR technical minimum requirements and the RR availability requirements referred to in paragraphs 1 to 3; and \n\n- (b)  inform its reserve instructing TSO about a reduction of the actual availability or a forced outage of its RR providing unit or its RR providing group or a part of its RR providing group as soon as possible. \n\n5. Each reserve instructing TSO shall ensure compliance with the RR technical requirements, the RR availability requirements and the connection requirements referred to in this Article with regard to its RR providing units and RR providing groups.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:161"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "RR minimum technical requirements",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q029",
+    "question": "Principal rules and procedures for the EU DSO entity obligations under elec_reg_2019_943",
+    "doc_id": "elec_reg_2019_943",
+    "reference_answer": "## _Article 54_ \n\n## **Principal rules and procedures for the EU DSO entity** \n\n1. The statutes of the EU DSO entity adopted in accordance with Article 53 shall safeguard the following principles: \n\n- (a)  participation in the work of the EU DSO entity is limited to registered members with the possibility of delegation within the membership; \n\n- (b)  strategic decisions regarding the activities of the EU DSO entity as well as policy guidelines for the board of directors are adopted by the general assembly; \n\n- (c)  decisions of the general assembly are adopted according with the following rules: \n\n   - (i)  each member disposes of a number of votes proportional to the number of that member's customers; \n\n   - (ii)  65 % of the votes attributed to the members are cast; and \n\n   - (iii)  the decision is adopted by a majority of 55 % of the members; \n\n- (d)  decisions of the general assembly are rejected according with the following rules: \n\n   - (i)  each member disposes of a number of votes proportional to the number of that member's customers; \n\n   - (ii)  35 % of the votes attributed to the members are cast; and \n\n   - (iii)  the decision is rejected by at least 25 % of the members; \n\n- (e)  the board of directors is elected by the general assembly for a mandate of a maximum of four years; \n\n- (f)  the board of directors nominates the President and the three Vice-Presidents from among the members of the board; \n\n- (g)  cooperation between transmission system operators and distribution system operators pursuant to Articles 56 and 57 is led by the board of directors; \n\n- (h)  decisions of the board of directors are adopted by an absolute majority; \n\n- (i)  on the basis of a proposal by the board of directors, the secretary general is appointed by the general assembly from among its members for a mandate of four years, renewable once; \n\n- (j)  on the basis of a proposal by the board of directors, Expert Groups are appointed by the general assembly and do not exceed 30 members, with the possibility of one-third of the members coming from outside the membership of EU DSO; in addition, one ‘country’ expert group shall be established and shall consist of one representative of distribution system operators from each Member State. \n\n2. Procedures adopted by the EU DSO entity shall safeguard the fair and proportionate treatment of its members and shall reflect the diverse geographical and economic structure of its membership. In particular, the procedures shall provide that: \n\n- (a)  the board of directors is composed of the President of the Board and 27 members' representatives, of which: \n\n   - (i)  nine are representatives of members with more than 1 million grid users; \n\n   - (ii)  nine are representatives of members with more than 100 000 and less than 1 million grid users; and \n\n   - (iii)  nine are representatives of members with less than 100 000 grid users; \n\n- (b)  representatives of existing DSO associations are permitted to participate as observers at the meetings of the board of directors; \n\n- (c)  the board of directors are not permitted to consist of more than three representatives of members who are based in the same Member State or in the same industrial group; \n\nOfficial Journal of the European Union \n\nL 158/105 \n\n14.6.2019 \n\nEN \n\n- (d)  each Vice-President of the Board is nominated among representatives of members in each category described in point (a); \n\n- (e)  representatives of members who are based in one Member State or the same industrial group do not constitute the majority of the participants in the Expert Group; \n\n- (f)  the board of directors establishes a Strategic Advisory group that provides its opinion to the board of directors and the Expert Groups and consists of representatives of the European DSO associations and representatives of those Member States which are not represented in the board of directors.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_reg_2019_943"
+    ],
+    "relevant_chunk_ids": [
+      "elec_reg_2019_943:article:54"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Principal rules and procedures for the EU DSO entity",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q030",
+    "question": "General requirements for sharing of FRR and RR between synchronous areas obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 175_ \n\n## **General requirements for sharing of FRR and RR between synchronous areas** \n\n1. In case of sharing of FRR or RR, the control capability providing TSO shall make available to the control capability receiving TSO a share of its own reserve capacity on FRR and RR required to comply with the reserve requirements for FRR and/or RR resulting from the FRR/RR dimensioning rules referred to in Articles 157 and 160. The control capability providing TSO can be either: \n\n- (a)  the reserve instructing TSO for the reserve capacity on FRR and RR subject to the sharing of FRR or RR; or \n\n- (b)  the TSO having access to its reserve capacity on FRR and RR subject to the sharing of FRR/RR through an implemented cross-border FRR/RR activation process as part of a FRR/RR exchange agreement. \n\n2. All TSOs of an LFC block shall specify in the LFC block operational agreement their roles and responsibilities of the control capability providing TSO, the control capability receiving TSO and the affected TSO for the sharing of FRR and RR with TSOs of other LFC blocks in other synchronous areas.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:175"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "General requirements for sharing of FRR and RR between synchronous areas",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q031",
+    "question": "Restrictions on the issuance of asset-referenced tokens used widely as a means of exchange obligations under mica_2023_1114",
+    "doc_id": "mica_2023_1114",
+    "reference_answer": "## _Article 23_ \n\n## **Restrictions on the issuance of asset-referenced tokens used widely as a means of exchange** \n\n1. Where, for an asset-referenced token, the estimated quarterly average number and average aggregate value of transactions per day associated to its uses as a means of exchange within a single currency area is higher than 1 million transactions and EUR 200 000 000, respectively, the issuer shall: \n\n- (a) stop issuing that asset-referenced token; and \n\n- (b) within 40 working days of reaching that threshold, submit a plan to the competent authority to ensure that the estimated quarterly average number and average aggregate value of those transactions per day is kept below 1 million transactions and EUR 200 000 000 respectively. \n\n2. The competent authority shall use the information provided by the issuer, its own estimates, or the estimates provided by the ECB or, where applicable, by the central bank referred to in Article 20(4), whichever is higher, in order to assess whether the threshold referred to in paragraph 1 is reached. \n\n3. Where several issuers issue the same asset-referenced token, the criteria referred in paragraph 1 shall be assessed by the competent authority after aggregating the data from all issuers. \n\n4. The issuer shall submit the plan referred to in paragraph 1, point (b), for approval to the competent authority. Where necessary, the competent authority shall require modifications, such as imposing a minimum denomination amount, in order to ensure a timely decrease of the use as a means of exchange of the asset-referenced token. \n\nOfficial Journal of the European Union \n\nL 150/85 \n\nEN \n\n9.6.2023 \n\n5. The competent authority shall only allow the issuer to issue the asset-referenced token again when it has evidence that the estimated quarterly average number and average aggregated value of transactions per day associated to its uses as a means of exchange within a single currency area is lower than 1 million transactions and EUR 200 000 000 respectively.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "mica_2023_1114"
+    ],
+    "relevant_chunk_ids": [
+      "mica_2023_1114:article:23"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Restrictions on the issuance of asset-referenced tokens used widely as a means of exchange",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q032",
+    "question": "Control area adequacy up to and including week-ahead obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 106_ \n\n## **Control area adequacy up to and including week-ahead** \n\n1. Each TSO shall contribute to the pan-European annual summer and winter generation adequacy outlooks applying the methodology adopted by ENTSO for Electricity referred to in Article 8(3)(f) of Regulation (EC) No 714/2009. \n\n2. Twice a year, each TSO shall perform a control area adequacy analysis for the following summer and winter respectively, taking into account pan-European scenarios consistent with the pan-European annual summer and winter generation adequacy outlooks. \n\n3. Each TSO shall update its control area adequacy analyses if it detects any probable changes to the availability status of power generating modules, load estimations, renewable energy sources estimations or cross zonal capacities that could significantly affect the expected adequacy.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:106"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Control area adequacy up to and including week-ahead",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q033",
+    "question": "Role of the EDIB obligations under data_act_2023_2854",
+    "doc_id": "data_act_2023_2854",
+    "reference_answer": "## _Article 42_ \n\n## **Role of the EDIB** \n\nThe EDIB established by the Commission as an expert group pursuant to Article 29 of Regulation (EU) 2022/868, in which competent authorities shall be represented, shall support the consistent application of this Regulation by: \n\n- (a) advising and assisting the Commission with regard to developing consistent practice of competent authorities in the enforcement of Chapters II, III, V and VII; \n\n- (b) facilitating cooperation between competent authorities through capacity-building and the exchange of information, in particular by establishing methods for the efficient exchange of information relating to the enforcement of the rights and obligations under Chapters II, III and V in cross-border cases, including coordination with regard to the setting of penalties; \n\n- (c) advising and assisting the Commission with regard to: \n\n   - (i) whether to request the drafting of harmonised standards referred to in Article 33(4), Article 35(4) and Article 36(5); \n\n   - (ii) the preparation of the implementing acts referred to in Article 33(5), Article 35(5) and (8) and Article 36(6); \n\n   - (iii) the preparation of the delegated acts referred to in Article 29(7) and Article 33(2); and \n\n   - (iv) the adoption of the guidelines laying down interoperable frameworks for common standards and practices for the functioning of common European data spaces referred to in Article 33(11). \n\n## CHAPTER X \n\n_**SUI GENERIS**_ **RIGHT UNDER DIRECTIVE 96/9/EC**",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "data_act_2023_2854"
+    ],
+    "relevant_chunk_ids": [
+      "data_act_2023_2854:article:42"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Role of the EDIB",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q034",
+    "question": "Cooperation on data transparency between the EU DSO entity and the ENTSO for Electricity obligations under metering_data_2023_1162",
+    "doc_id": "metering_data_2023_1162",
+    "reference_answer": "_Article 11_ \n\n## **Cooperation on data transparency between the EU DSO entity and the ENTSO for Electricity** \n\n> 1. The cooperation foreseen between the European Network of Transmission System Operators for Electricity (the ‘ENTSO for Electricity’) and the European Entity for Distribution System Operators (the ‘EU DSO entity’), in Article 30(1) points (g) and (k) and Article 55(1) points (d) and (e) of the Regulation (EU) 2019/943, may take the form of a Joint Working Group setting up a process to collect and publish national practices provided by the Member States. ENTSO for Electricity and EU DSO entity may in that way also cooperate to advise and support the Commission in monitoring the implementation of, and further developing the implementing acts on data interoperability under Article 24(2) of Directive (EU) 2019/944. \n\nOfficial Journal of the European Union \n\nL 154/18 EN \n\n15.6.2023 \n\n2. While preparing their advice and undertaking their supporting activities to the Commission, the ENTSO for Electricity and EU DSO entity cooperate closely with representatives of national regulatory authorities, competent authorities and regulated entities with institutional roles at national level regarding the right to access to metering and consumption data, as well as with all relevant stakeholders, including consumer associations, electricity retailers, European standardisation organisations, service and technology providers, and equipment and component manufacturers.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "metering_data_2023_1162"
+    ],
+    "relevant_chunk_ids": [
+      "metering_data_2023_1162:article:11"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Cooperation on data transparency between the EU DSO entity and the ENTSO for Electricity",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q035",
+    "question": "Terms and conditions or methodologies of TSOs obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 5_ \n\n## **Terms and conditions or methodologies of TSOs** \n\n1. TSOs shall develop the terms and conditions or methodologies required by this Regulation and submit them for approval to the competent regulatory authorities in accordance with Article 6(2) and (3) or for approval to the entity designated by the Member State in accordance with Article 6(4) within the respective deadlines set out in this Regulation. \n\n2. Where a proposal for terms and conditions or methodologies pursuant to this Regulation needs to be developed and agreed by more than one TSO, the participating TSOs shall closely cooperate. TSOs, with the assistance of ENTSO for Electricity, shall regularly inform the regulatory authorities and the Agency about the progress of developing those terms and conditions or methodologies. \n\n3. Where no consensus is reached among TSOs deciding on proposals for terms and conditions or methodologies in accordance with Article 6(2), they shall decide by qualified majority. The qualified majority for proposals in accordance with Article 6(2) shall require a majority of: \n\n- (a)  TSOs representing at least 55 % of the Member States; and \n\n- (b)  TSOs representing Member States comprising at least 65 % of the population of the Union. \n\n4. A blocking minority for decisions in accordance with Article 6(2) must include TSOs representing at least four Member States, failing of which the qualified majority shall be deemed attained. \n\n5. Where the regions concerned are composed of more than five Member States and no consensus is reached among TSOs deciding on proposals for terms and conditions or methodologies in accordance with Article 6(3) they shall decide by qualified majority. A qualified majority for proposals in accordance with Article 6(3) shall require a majority of: \n\n- (a)  TSOs representing at least 72 % of the Member States concerned; and \n\n- (b)  TSOs representing Member States comprising at least 65 % of the population of the concerned region. \n\nOfficial Journal of the European Union \n\nL 220/14 \n\n25.8.2017 \n\nEN \n\n6. A blocking minority for decisions in accordance with Article 6(3) must include at least a minimum number of TSOs representing more than 35 % of the population of the participating Member States, plus TSOs representing at least one additional Member State concerned, failing of which the qualified majority shall be deemed attained. \n\n7. TSOs deciding on proposals for terms and conditions or methodologies in accordance with Article 6(3) in relation to regions composed of five Member States or less shall decide on the basis of a consensus. \n\n8. For TSO decisions under paragraphs 3 and 4, one vote shall be attributed per Member State. If there is more than one TSO in the territory of a Member State, the Member State shall allocate the voting powers among the TSOs. \n\n9. Where TSOs fail to submit a proposal for terms and conditions or methodologies to the regulatory authorities in accordance with Article 6(2) and (3) or to the entities designated by the Member States in accordance with Article 6(4) within the deadlines defined in this Regulation, they shall provide the competent regulatory authorities and the Agency with the relevant drafts of the terms and conditions or methodologies, and explain why an agreement has not been reached. The Agency shall inform the Commission and shall, in cooperation with the competent regulatory authorities, at the Commission's request, investigate the reasons for the failure and inform the Commission thereof. The Commission shall take the appropriate steps to make possible the adoption of the required terms and conditions or methodologies within 4 months from the receipt of the Agency's information.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:5"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Terms and conditions or methodologies of TSOs",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q036",
+    "question": "Mutual assistance obligations under gdpr_2016_679",
+    "doc_id": "gdpr_2016_679",
+    "reference_answer": "## _Article 61_ \n\n## **Mutual assistance** \n\n1. Supervisory authorities shall provide each other with relevant information and mutual assistance in order to implement and apply this Regulation in a consistent manner, and shall put in place measures for effective cooperation with one another. Mutual assistance shall cover, in particular, information requests and supervisory measures, such as requests to carry out prior authorisations and consultations, inspections and investigations. \n\n2. Each supervisory authority shall take all appropriate measures required to reply to a request of another supervisory authority without undue delay and no later than one month after receiving the request. Such measures may include, in particular, the transmission of relevant information on the conduct of an investigation. \n\n3. Requests for assistance shall contain all the necessary information, including the purpose of and reasons for the request. Information exchanged shall be used only for the purpose for which it was requested. \n\n4. The requested supervisory authority shall not refuse to comply with the request unless: \n\n- (a)  it is not competent for the subject-matter of the request or for the measures it is requested to execute; or \n\n(b)  compliance with the request would infringe this Regulation or Union or Member State law to which the supervisory authority receiving the request is subject. \n\n5. The requested supervisory authority shall inform the requesting supervisory authority of the results or, as the case may be, of the progress of the measures taken in order to respond to the request. The requested supervisory authority shall provide reasons for any refusal to comply with a request pursuant to paragraph 4. \n\n6. Requested supervisory authorities shall, as a rule, supply the information requested by other supervisory authorities by electronic means, using a standardised format. \n\n7. Requested supervisory authorities shall not charge a fee for any action taken by them pursuant to a request for mutual assistance. Supervisory authorities may agree on rules to indemnify each other for specific expenditure arising from the provision of mutual assistance in exceptional circumstances. \n\n8. Where a supervisory authority does not provide the information referred to in paragraph 5 of this Article within one month of receiving the request of another supervisory authority, the requesting supervisory authority may adopt a provisional measure on the territory of its Member State in accordance with Article 55(1). In that case, the urgent need to act under Article 66(1) shall be presumed to be met and require an urgent binding decision from the Board pursuant to Article 66(2). \n\n9. The Commission may, by means of implementing acts, specify the format and procedures for mutual assistance referred to in this Article and the arrangements for the exchange of information by electronic means between supervisory authorities, and between supervisory authorities and the Board, in particular the standardised format referred to in paragraph 6 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 93(2).",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "gdpr_2016_679"
+    ],
+    "relevant_chunk_ids": [
+      "gdpr_2016_679:article:61"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Mutual assistance",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q037",
+    "question": "Scheduled data exchange obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 49_ \n\n## **Scheduled data exchange** \n\nUnless otherwise provided by the TSO, each power generating facility owner of a power generating module which is a SGU in accordance with Article 2(1)(a) and 2(1)(e) connected to the distribution system shall provide the TSO and the DSO to which it has the connection point, with at least the following data: \n\n- (a)  its scheduled unavailability, scheduled active power restriction and its forecasted scheduled active power output at the connection point; \n\n(b)  any forecasted restriction in the reactive power control capability; and \n\n- (c)  as an exception to paragraphs (a) and (b), in regions with a central dispatch system, data requested by the TSO for the preparation of its active power output schedule.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:49"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Scheduled data exchange",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q038",
+    "question": "Establishment and mission of regional coordination centres obligations under elec_reg_2019_943",
+    "doc_id": "elec_reg_2019_943",
+    "reference_answer": "## _Article 35_ \n\n## **Establishment and mission of regional coordination centres** \n\n1. By 5 July 2020, all transmission system operators of a system operation region shall submit a proposal for the establishment of regional coordination centres to the regulatory authorities concerned in accordance with the criteria set out in this Chapter. \n\nThe regulatory authorities of the system operation region shall review and approve the proposal. \n\nThe proposal shall at least include the following elements: \n\n- (a)  the Member State of the prospective seat of the regional coordination centres and the participating transmission system operators; \n\n- (b)  the organisational, financial and operational arrangements necessary to ensure the efficient, secure and reliable operation of the interconnected transmission system; \n\n- (c)  an implementation plan for the entry into operation of the regional coordination centres; \n\n- (d)  the statutes and rules of procedure of the regional coordination centres; \n\n- (e)  a description of cooperative processes in accordance with Article 38; \n\n- (f)  a description of the arrangements concerning the liability of the regional coordination centres in accordance with Article 47; \n\n- (g)  where two regional coordination centres are maintained on a rotational basis in accordance with Article 36(2), a description of the arrangements to provide clear responsibilities to those regional coordination centres and procedures on the execution of their tasks. \n\n2. Following approval by regulatory authorities of the proposal in paragraph 1, the regional coordination centres shall replace the regional security coordinators established pursuant to the system operation guideline adopted on the basis of Article 18(5) of Regulation (EC) No 714/2009 and shall enter into operation by 1 July 2022. \n\n3. Regional coordination centres shall have a legal form referred to in Annex II to Directive (EU) 2017/1132 of the European Parliament and of the Council ([23] ). \n\n4. In performing their tasks under Union law, regional coordination centres shall act independently of individual national interests and independently of the interests of transmission system operators. \n\n5. Regional coordination centres shall complement the role of transmission system operators by performing the tasks of regional relevance assigned to them in accordance with Article 37. Transmission system operators shall be responsible for managing electricity flows and ensuring a secure, reliable and efficient electricity system in accordance with point (d) of Article 40(1) of Directive (EU) 2019/944. \n\n> ([23] ) Directive (EU) 2017/1132 of the European Parliament and of the Council of 14 June 2017 relating to certain aspects of company law (OJ L 169, 30.6.2017, p. 46). \n\nOfficial Journal of the European Union \n\nL 158/96 \n\n14.6.2019 \n\nEN",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_reg_2019_943"
+    ],
+    "relevant_chunk_ids": [
+      "elec_reg_2019_943:article:35"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Establishment and mission of regional coordination centres",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q039",
+    "question": "Requirements for qualified electronic signature creation devices obligations under eidas_2014_910",
+    "doc_id": "eidas_2014_910",
+    "reference_answer": "## _Article 29_ \n\n## **Requirements for qualified electronic signature creation devices** \n\n1. Qualified electronic signature creation devices shall meet the requirements laid down in Annex II. \n\n2. The Commission may, by means of implementing acts, establish reference numbers of standards for qualified electronic signature creation devices. Compliance with the requirements laid down in Annex II shall be presumed where a qualified electronic signature creation device meets those standards. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "eidas_2014_910"
+    ],
+    "relevant_chunk_ids": [
+      "eidas_2014_910:article:29"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Requirements for qualified electronic signature creation devices",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q040",
+    "question": "Marketing communications obligations under mica_2023_1114",
+    "doc_id": "mica_2023_1114",
+    "reference_answer": "## _Article 29_ \n\n## **Marketing communications** \n\n1. Any marketing communications relating to an offer to the public of an asset-referenced token, or to the admission to trading of such asset-referenced token, shall comply with all of the following requirements: \n\n- (a) the marketing communications are clearly identifiable as such; \n\n- (b) the information in the marketing communications is fair, clear and not misleading; \n\n- (c) the information in the marketing communications is consistent with the information in the crypto-asset white paper; \n\n- (d) the marketing communications clearly state that a crypto-asset white paper has been published and clearly indicate the address of the website of the issuer of the asset-referenced token, as well as a telephone number and an email address to contact the issuer. \n\n2. Marketing communications shall contain a clear and unambiguous statement that the holders of the assetreferenced token have a right of redemption against the issuer at any time. \n\n3. Marketing communications and any modifications thereto shall be published on the issuer’s website. \n\n4. Competent authorities shall not require prior approval of marketing communications before their publication. \n\n5. Marketing communications shall be notified to competent authorities upon request. \n\n6. No marketing communications shall be disseminated prior to the publication of the crypto-asset white paper. Such restriction does not affect the ability of the issuer of the asset-referenced token to conduct market soundings. \n\nOfficial Journal of the European Union \n\nL 150/89 \n\nEN \n\n9.6.2023",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "mica_2023_1114"
+    ],
+    "relevant_chunk_ids": [
+      "mica_2023_1114:article:29"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Marketing communications",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q041",
+    "question": "Sharing of RR between synchronous areas obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "_Article 179_ \n\n## **Sharing of RR between synchronous areas** \n\n1. All TSOs of each synchronous area shall define in the synchronous area operational agreement a method for determining the limits for sharing of RR with other synchronous areas. That method shall take into account: \n\n- (a)  the operational impact between the synchronous areas; \n\n- (b)  the stability of the RRP of the synchronous area; \n\n- (c)  the maximum reduction of RR that can be taken into account in the RR dimensioning rules in accordance with Article 160 as a result of the RR sharing; \n\n- (d)  the ability of the TSOs of the synchronous area to comply with the frequency quality target parameters defined in accordance with Article 127 and the ability of the LFC blocks to comply with the FRCE error target parameters defined in accordance with Article 128; and \n\n- (e)  the operational security. \n\n2. All TSOs of the LFC blocks involved in the sharing of RR between synchronous areas shall organise that sharing so that the TSOs of an LFC block in the first synchronous area may receive a share of the total reserve capacity on RR required for their LFC block as defined in accordance with Article 160(2) from a LFC block in the second synchronous area. \n\n3. Each operator of an HVDC interconnector shall control the active power flow over the HVDC interconnector following the instructions provided by either the control capability providing TSO or the control capability receiving TSO in accordance with the RR technical minimum requirements in Article 161. \n\n4. All TSOs of each LFC block to which the reserve control capability providing TSO and reserve control capability receiving TSO belong to, shall specify the conditions for the sharing of RR in an RR sharing agreement. \n\n## _CHAPTER 3_ \n\n## _**Cross-border activation process for FRR/RR**_",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:179"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Sharing of RR between synchronous areas",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q042",
+    "question": "Publication of the crypto-asset white paper and of the marketing communications obligations under mica_2023_1114",
+    "doc_id": "mica_2023_1114",
+    "reference_answer": "## _Article 9_ \n\n## **Publication of the crypto-asset white paper and of the marketing communications** \n\n1. Offerors and persons seeking admission to trading of crypto-assets other than asset-referenced tokens or e-money tokens shall publish their crypto-asset white papers and, where applicable, their marketing communications, on their website, which shall be publicly accessible, at a reasonable time in advance of, and in any event before the starting date of, the offer to the public of those crypto-assets or the admission to trading of those crypto-assets. The crypto-asset white papers and, where applicable, the marketing communications, shall remain available on the website of the offerors or persons seeking admission trading for as long as the crypto-assets are held by the public. \n\nOfficial Journal of the European Union \n\nL 150/73 \n\nEN \n\n9.6.2023 \n\n2. The published crypto-asset white papers and, where applicable, the marketing communications, shall be identical to the version notified to the competent authority in accordance with Article 8 or, where applicable, to the version modified in accordance with Article 12.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "mica_2023_1114"
+    ],
+    "relevant_chunk_ids": [
+      "mica_2023_1114:article:9"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Publication of the crypto-asset white paper and of the marketing communications",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q043",
+    "question": "Stakeholder involvement obligations under entso_cacm_2015_1222",
+    "doc_id": "entso_cacm_2015_1222",
+    "reference_answer": "## _Article 11_ \n\n## **Stakeholder involvement** \n\nThe Agency, in close cooperation with ENTSO for Electricity, shall organise stakeholder involvement regarding single day-ahead and intraday coupling and other aspects of the implementation of this Regulation. This shall include regular meetings with stakeholders to identify problems and propose improvements notably related to the single day-ahead and intraday coupling. This shall not replace the stakeholder consultations in accordance with Article 12.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_cacm_2015_1222"
+    ],
+    "relevant_chunk_ids": [
+      "entso_cacm_2015_1222:article:11"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Stakeholder involvement",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q044",
+    "question": "Contingency analysis obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "_Article 34_ \n\n## **Contingency analysis** \n\n1. Each TSO shall perform contingency analysis in its observability area in order to identify the contingencies which endanger or may endanger the operational security of its control area and to identify the remedial actions that may be necessary to address the contingencies, including mitigation of the impact of exceptional contingencies. \n\n2. Each TSO shall ensure that potential violations of the operational security limits in its control area which are identified by the contingency analysis do not endanger the operational security of its transmission system or of intercon­ nected transmission systems. \n\nOfficial Journal of the European Union \n\nL 220/30 \n\n25.8.2017 \n\nEN \n\n3. Each TSO shall perform contingency analysis based on the forecast of operational data and on real-time operational data from its observability area. The starting point for the contingency analysis in the N-Situation shall be the relevant topology of the transmission system which shall include planned outages in the operational planning phases.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:34"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Contingency analysis",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q045",
+    "question": "Right of access to accounts obligations under elec_dir_2019_944",
+    "doc_id": "elec_dir_2019_944",
+    "reference_answer": "## _Article 55_ \n\n## **Right of access to accounts** \n\n1. Member States or any competent authority that they designate, including the regulatory authorities referred to in Article 57, shall, insofar as necessary to carry out their functions, have right of access to the accounts of electricity undertakings as set out in Article 56. \n\n2. Member States and any designated competent authority, including the regulatory authorities, shall preserve the confidentiality of commercially sensitive information. Member States may provide for the disclosure of such information where such disclosure is necessary in order for the competent authorities to carry out their functions.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_dir_2019_944"
+    ],
+    "relevant_chunk_ids": [
+      "elec_dir_2019_944:article:55"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Right of access to accounts",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q046",
+    "question": "Certification of qualified electronic signature creation devices obligations under eidas_2014_910",
+    "doc_id": "eidas_2014_910",
+    "reference_answer": "_Article 30_ \n\n## **Certification of qualified electronic signature creation devices** \n\n1. Conformity of qualified electronic signature creation devices with the requirements laid down in Annex II shall be certified by appropriate public or private bodies designated by Member States. \n\nOfficial Journal of the European Union \n\nL 257/102 \n\nEN \n\n28.8.2014 \n\n2. Member States shall notify to the Commission the names and addresses of the public or private body referred to in paragraph 1. The Commission shall make that information available to Member States. \n\n3. The certification referred to in paragraph 1 shall be based on one of the following: \n\n- (a) a security evaluation process carried out in accordance with one of the standards for the security assessment of information technology products included in the list established in accordance with the second subparagraph; or \n\n- (b) a process other than the process referred to in point (a), provided that it uses comparable security levels and provided that the public or private body referred to in paragraph 1 notifies that process to the Commission. That process may be used only in the absence of standards referred to in point (a) or when a security evaluation process referred to in point (a) is ongoing. \n\nThe Commission shall, by means of implementing acts, establish a list of standards for the security assessment of information technology products referred to in point (a). Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2). \n\n4. The Commission shall be empowered to adopt delegated acts in accordance with Article 47 concerning the establishment of specific criteria to be met by the designated bodies referred to in paragraph 1 of this Article.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "eidas_2014_910"
+    ],
+    "relevant_chunk_ids": [
+      "eidas_2014_910:article:30"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Certification of qualified electronic signature creation devices",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q047",
+    "question": "Consultation procedure obligations under elec_reg_2019_943",
+    "doc_id": "elec_reg_2019_943",
+    "reference_answer": "_Article 40_ \n\n## **Consultation procedure** \n\n1. Regional coordination centres shall develop a procedure to organise, in the exercise of their daily operational duties and tasks, the appropriate and regular consultation of transmission system operators in the system operation region, other regional coordination centres and of relevant stakeholders. In order to ensure that regulatory issues can be addressed, regulatory authorities shall be involved when required. \n\n2. Regional coordination centres shall consult the Member States in the system operation region and, where there is a regional forum, their regional forums on matters of political relevance excluding the day-to-day activities of regional coordination centres and the implementation of their tasks. Regional coordination centres shall take due account of the recommendations of the Member States and where applicable, of their regional forums.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_reg_2019_943"
+    ],
+    "relevant_chunk_ids": [
+      "elec_reg_2019_943:article:40"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Consultation procedure",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q048",
+    "question": "Right of Member States to provide for more detailed measures obligations under elec_reg_2019_943",
+    "doc_id": "elec_reg_2019_943",
+    "reference_answer": "## _Article 62_ \n\n## **Right of Member States to provide for more detailed measures** \n\nThis Regulation shall be without prejudice to the rights of Member States to maintain or introduce measures that contain more detailed provisions than those set out in this Regulation, in the guidelines referred to in Article 61 or in the network codes referred to in Article 59, provided that those measures are compatible with Union law. \n\n## CHAPTER VIII \n\n## **FINAL PROVISIONS**",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_reg_2019_943"
+    ],
+    "relevant_chunk_ids": [
+      "elec_reg_2019_943:article:62"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Right of Member States to provide for more detailed measures",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q049",
+    "question": "Activation optimisation function obligations under entso_ebgl_2017_2195",
+    "doc_id": "entso_ebgl_2017_2195",
+    "reference_answer": "_Article 31_ \n\n## **Activation optimisation function** \n\n1. All TSOs shall establish an activation optimisation function in accordance with Article 29 and this Article for the optimisation of the activation of balancing energy bids from different common merit order lists. This function shall take into account at least: \n\n- (a)  activation processes and technical constrains from different balancing energy products; \n\n- (b)  operational security; \n\n- (c)  all balancing energy bids included in the compatible common merit order lists; \n\nOfficial Journal of the European Union \n\nL 312/34 \n\n28.11.2017 \n\nEN \n\n(d)  the possibility to net the counteracting activation requests from TSOs; \n\n- (e)  submitted activation requests of all TSOs; \n\n- (f)  available cross-zonal capacity. \n\n2. Common merit order lists shall consist of balancing energy bids from standard products. All TSOs shall establish the necessary common merit order lists for the standard products. Upward and downward balancing energy bids shall be separated in different common merit order lists. \n\n3. Each activation optimisation function shall use at least one common merit order list for upward balancing energy bids and one common merit order list for downward balancing energy bids. \n\n4. TSOs shall ensure that the balancing energy bids submitted to the common merit order lists are expressed in euros and make reference to the market time unit. \n\n5. Depending on the requirement for standard products for balancing energy, TSOs may create more common merit order lists. \n\n6. Each TSO shall submit its activation requests for balancing energy bids to the activation optimisation function. \n\n7. The activation optimisation function shall select balancing energy bids and request the activation of selected balancing energy bids from the connecting TSOs where the balancing service provider, associated with the selected balancing energy bid, is connected. \n\n8. The activation optimisation function shall submit the confirmation of the activated balancing energy bids to the TSO requesting the activation of the balancing energy bids. The activated balancing service providers shall be responsible for delivering the requested volume until the end of the delivery period. \n\n9. All TSOs that operate the frequency restoration process and the reserve replacement process to balance their LFC area shall strive to use all balancing energy bids from relevant common merit order lists to balance the system in the most efficient way, taking into account operational security. \n\n10. TSOs that do not use the reserve replacement process to balance their LFC area shall strive to use all balancing energy bids from relevant common merit order lists for frequency restoration reserves to balance the system in the most efficient way, taking into account operational security. \n\n11. Except in the normal state, TSOs may decide to balance the system using only the balancing energy bids from balancing service providers in its own control area if such decision helps alleviate the severity of the current system state. The TSO shall publish a justification for such decision without undue delay. \n\n## _CHAPTER 2_ \n\n## _**Balancing capacity**_",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ebgl_2017_2195"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ebgl_2017_2195:article:31"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Activation optimisation function",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q050",
+    "question": "Methodology for calculating scheduled exchanges resulting from single day-ahead coupling obligations under entso_cacm_2015_1222",
+    "doc_id": "entso_cacm_2015_1222",
+    "reference_answer": "_Article 43_ \n\n## **Methodology for calculating scheduled exchanges resulting from single day-ahead coupling** \n\n1. By 16 months after the entry into force of this Regulation, TSOs which intend to calculate scheduled exchanges resulting from single day-ahead coupling shall develop a proposal for a common methodology for this calculation. The proposal shall be subject to consultation in accordance with Article 12. \n\n> 2. The methodology shall describe the calculation and shall list the information which shall be provided by the relevant NEMOs to the scheduled exchange calculator established in accordance with Article 8(2)(g) and the time limits for delivering this information. The time limit for delivering information shall be no later than 15.30 market time dayahead. \n\nOfficial Journal of the European Union \n\nL 197/57 \n\n25.7.2015 \n\nEN \n\n3. The calculation shall be based on net positions for each market time unit. \n\n4. No later than two years after the approval by the regulatory authorities of the concerned region of the proposal referred to in paragraph 1, TSOs applying scheduled exchanges shall review the methodology. Thereafter, if requested by the competent regulatory authorities, the methodology shall be reviewed every two years.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_cacm_2015_1222"
+    ],
+    "relevant_chunk_ids": [
+      "entso_cacm_2015_1222:article:43"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Methodology for calculating scheduled exchanges resulting from single day-ahead coupling",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q051",
+    "question": "Real-time data exchange obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "## _Article 50_ \n\n## **Real-time data exchange** \n\n1. Unless otherwise provided by the TSO, each power generating facility owner of a power generating module which is a SGU in accordance with Article 2(1)(a) and (e) connected to the distribution system shall provide the TSO and the DSO to which it has the connection point, in real-time, at least the following data: \n\n- (a)  status of the switching devices and circuit breakers at the connection point; and \n\n- (b)  active and reactive power flows, current, and voltage at the connection point. \n\n2. Each TSO shall define in coordination with the responsible DSOs which SGUs may be exempted from providing the real-time data listed in paragraph 1 directly to the TSO. In such cases, the responsible TSOs and DSOs shall agree on the aggregated real-time data of the SGUs concerned to be delivered to the TSO.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:50"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Real-time data exchange",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q052",
+    "question": "Forward markets obligations under elec_reg_2019_943",
+    "doc_id": "elec_reg_2019_943",
+    "reference_answer": "_Article 9_ \n\n## **Forward markets** \n\n1. In accordance with Regulation (EU) 2016/1719, transmission system operators shall issue long-term transmission rights or have equivalent measures in place to allow for market participants, including owners of power-generating facilities using renewable energy sources, to hedge price risks across bidding zone borders, unless an assessment of the forward market on the bidding zone borders performed by the competent regulatory authorities shows that there are sufficient hedging opportunities in the concerned bidding zones. \n\n2. Long-term transmission rights shall be allocated in a transparent, market based and non-discriminatory manner through a single allocation platform. \n\n3. Subject to compliance with Union competition law, market operators shall be free to develop forward hedging products, including long-term forward hedging products, to provide market participants, including owners of powergenerating facilities using renewable energy sources, with appropriate possibilities for hedging financial risks against price fluctuations. Member States shall not require that such hedging activity be limited to trades within a Member State or bidding zone.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "elec_reg_2019_943"
+    ],
+    "relevant_chunk_ids": [
+      "elec_reg_2019_943:article:9"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Forward markets",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q053",
+    "question": "Accuracy, robustness and cybersecurity obligations under eu_ai_act_2024_1689",
+    "doc_id": "eu_ai_act_2024_1689",
+    "reference_answer": "## _Article 15_ \n\n## **Accuracy, robustness and cybersecurity** \n\n1. High-risk AI systems shall be designed and developed in such a way that they achieve an appropriate level of accuracy, robustness, and cybersecurity, and that they perform consistently in those respects throughout their lifecycle. \n\n2. To address the technical aspects of how to measure the appropriate levels of accuracy and robustness set out in paragraph 1 and any other relevant performance metrics, the Commission shall, in cooperation with relevant stakeholders and organisations such as metrology and benchmarking authorities, encourage, as appropriate, the development of benchmarks and measurement methodologies. \n\n3. The levels of accuracy and the relevant accuracy metrics of high-risk AI systems shall be declared in the accompanying instructions of use. \n\n4. High-risk AI systems shall be as resilient as possible regarding errors, faults or inconsistencies that may occur within the system or the environment in which the system operates, in particular due to their interaction with natural persons or other systems. Technical and organisational measures shall be taken in this regard. \n\nThe robustness of high-risk AI systems may be achieved through technical redundancy solutions, which may include backup or fail-safe plans. \n\nHigh-risk AI systems that continue to learn after being placed on the market or put into service shall be developed in such a way as to eliminate or reduce as far as possible the risk of possibly biased outputs influencing input for future operations (feedback loops), and as to ensure that any such feedback loops are duly addressed with appropriate mitigation measures. \n\n5. High-risk AI systems shall be resilient against attempts by unauthorised third parties to alter their use, outputs or performance by exploiting system vulnerabilities. \n\nThe technical solutions aiming to ensure the cybersecurity of high-risk AI systems shall be appropriate to the relevant circumstances and the risks. \n\nThe technical solutions to address AI specific vulnerabilities shall include, where appropriate, measures to prevent, detect, respond to, resolve and control for attacks trying to manipulate the training data set (data poisoning), or pre-trained components used in training (model poisoning), inputs designed to cause the AI model to make a mistake (adversarial examples or model evasion), confidentiality attacks or model flaws. \n\nELI: http://data.europa.eu/eli/reg/2024/1689/oj \n\n61/144 \n\nEN \n\nOJ L, 12.7.2024 \n\n## _SECTION 3_ \n\n## _**Obligations of providers and deployers of high-risk AI systems and other parties**_",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "eu_ai_act_2024_1689"
+    ],
+    "relevant_chunk_ids": [
+      "eu_ai_act_2024_1689:article:15"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Accuracy, robustness and cybersecurity",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q054",
+    "question": "Right to erasure (‘right to be forgotten’) obligations under gdpr_2016_679",
+    "doc_id": "gdpr_2016_679",
+    "reference_answer": "_Article 17_ \n\n## **Right to erasure (‘right to be forgotten’)** \n\n1. The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay and the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: \n\n- (a)  the personal data are no longer necessary in relation to the purposes for which they were collected or otherwise processed; \n\nOfficial Journal of the European Union \n\nL 119/44 \n\n4.5.2016 \n\nEN \n\n- (b)  the data subject withdraws consent on which the processing is based according to point (a) of Article 6(1), or point (a) of Article 9(2), and where there is no other legal ground for the processing; \n\n- (c)  the data subject objects to the processing pursuant to Article 21(1) and there are no overriding legitimate grounds for the processing, or the data subject objects to the processing pursuant to Article 21(2); \n\n- (d)  the personal data have been unlawfully processed; \n\n- (e)  the personal data have to be erased for compliance with a legal obligation in Union or Member State law to which the controller is subject; \n\n- (f)  the personal data have been collected in relation to the offer of information society services referred to in Article 8(1). \n\n2. Where the controller has made the personal data public and is obliged pursuant to paragraph 1 to erase the personal data, the controller, taking account of available technology and the cost of implementation, shall take reasonable steps, including technical measures, to inform controllers which are processing the personal data that the data subject has requested the erasure by such controllers of any links to, or copy or replication of, those personal data. \n\n3. Paragraphs 1 and 2 shall not apply to the extent that processing is necessary: \n\n- (a)  for exercising the right of freedom of expression and information; \n\n- (b)  for compliance with a legal obligation which requires processing by Union or Member State law to which the controller is subject or for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller; \n\n- (c)  for reasons of public interest in the area of public health in accordance with points (h) and (i) of Article 9(2) as well as Article 9(3); \n\n- (d)  for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes in accordance with Article 89(1) in so far as the right referred to in paragraph 1 is likely to render impossible or seriously impair the achievement of the objectives of that processing; or \n\n- (e)  for the establishment, exercise or defence of legal claims.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "gdpr_2016_679"
+    ],
+    "relevant_chunk_ids": [
+      "gdpr_2016_679:article:17"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Right to erasure (‘right to be forgotten’)",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q055",
+    "question": "Regional outage coordination obligations under entso_sogl_2017_1485",
+    "doc_id": "entso_sogl_2017_1485",
+    "reference_answer": "_Article 80_ \n\n## **Regional outage coordination** \n\n1. The outage coordination regions within which the TSOs shall proceed to outage coordination shall be at least equal to the capacity calculation regions. \n\n2. The TSOs of two or more outage coordination regions can agree to merge them into one unique outage coordination region. In that case they shall identify the regional security coordinator performing the tasks referred to in Article 77(3). \n\n3. Each TSO shall provide the regional security coordinator with the information necessary to detect and solve regional outage planning incompatibilities, including at least: \n\n- (a)  the availability plans of its internal relevant assets, stored on the ENTSO for Electricity operational planning data environment; \n\nOfficial Journal of the European Union \n\nL 220/57 \n\n25.8.2017 \n\nEN \n\n- (b)  the most recent availability plans for all non-relevant assets of its control area which are: \n\n   - (i)  capable of influencing the results of the outage planning incompatibility analysis; \n\n   - (ii)  modelled in the individual grid models which are used for the outage incompatibility assessment; \n\n- (c)  scenarios on which the outage planning incompatibilities have to be investigated and used to build the corresponding common grid models derived from the common grid models for different time-frames established in accordance with Articles 67 and 79. \n\n4. Each regional security coordinator shall perform regional operational security analyses on the basis of the information provided by the relevant TSOs in order to detect any outage planning incompatibility. It shall provide all TSOs of the outage coordination region with a list of detected outage planning incompatibilities and the solutions it proposes to solve those outage planning incompatibilities. \n\n5. In performing their obligations under paragraph 4, each regional security coordinator shall coordinate its analyses with other regional security coordinators. \n\n6. In performing their obligations in accordance with Article 98(3) and Article 100(4)(b), all TSOs shall take into account the results of the assessment provided by the regional security coordinator in accordance with paragraph 3 and paragraph 4.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_sogl_2017_1485"
+    ],
+    "relevant_chunk_ids": [
+      "entso_sogl_2017_1485:article:80"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Regional outage coordination",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": false,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q056",
+    "question": "Tasks of the data protection officer obligations under gdpr_2016_679",
+    "doc_id": "gdpr_2016_679",
+    "reference_answer": "## _Article 39_ \n\n## **Tasks of the data protection officer** \n\n1. The data protection officer shall have at least the following tasks: \n\n- (a)  to inform and advise the controller or the processor and the employees who carry out processing of their obligations pursuant to this Regulation and to other Union or Member State data protection provisions; \n\n- (b)  to monitor compliance with this Regulation, with other Union or Member State data protection provisions and with the policies of the controller or processor in relation to the protection of personal data, including the assignment of responsibilities, awareness-raising and training of staff involved in processing operations, and the related audits; \n\n- (c)  to provide advice where requested as regards the data protection impact assessment and monitor its performance pursuant to Article 35; \n\n- (d)  to cooperate with the supervisory authority; \n\n- (e)  to act as the contact point for the supervisory authority on issues relating to processing, including the prior consultation referred to in Article 36, and to consult, where appropriate, with regard to any other matter. \n\n2. The data protection officer shall in the performance of his or her tasks have due regard to the risk associated with processing operations, taking into account the nature, scope, context and purposes of processing. \n\n## Section 5 \n\n## **Codes of conduct and certification**",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "gdpr_2016_679"
+    ],
+    "relevant_chunk_ids": [
+      "gdpr_2016_679:article:39"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Tasks of the data protection officer",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q057",
+    "question": "Application of a conformity assessment body for notification obligations under eu_ai_act_2024_1689",
+    "doc_id": "eu_ai_act_2024_1689",
+    "reference_answer": "## _Article 29_ \n\n## **Application of a conformity assessment body for notification** \n\n1. Conformity assessment bodies shall submit an application for notification to the notifying authority of the Member State in which they are established. \n\nELI: http://data.europa.eu/eli/reg/2024/1689/oj \n\n70/144 \n\nEN \n\nOJ L, 12.7.2024 \n\n2. The application for notification shall be accompanied by a description of the conformity assessment activities, the conformity assessment module or modules and the types of AI systems for which the conformity assessment body claims to be competent, as well as by an accreditation certificate, where one exists, issued by a national accreditation body attesting that the conformity assessment body fulfils the requirements laid down in Article 31. \n\nAny valid document related to existing designations of the applicant notified body under any other Union harmonisation legislation shall be added. \n\n3. Where the conformity assessment body concerned cannot provide an accreditation certificate, it shall provide the notifying authority with all the documentary evidence necessary for the verification, recognition and regular monitoring of its compliance with the requirements laid down in Article 31. \n\n4. For notified bodies which are designated under any other Union harmonisation legislation, all documents and certificates linked to those designations may be used to support their designation procedure under this Regulation, as appropriate. The notified body shall update the documentation referred to in paragraphs 2 and 3 of this Article whenever relevant changes occur, in order to enable the authority responsible for notified bodies to monitor and verify continuous compliance with all the requirements laid down in Article 31.",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "eu_ai_act_2024_1689"
+    ],
+    "relevant_chunk_ids": [
+      "eu_ai_act_2024_1689:article:29"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Application of a conformity assessment body for notification",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q058",
+    "question": "Market-based allocation process obligations under entso_ebgl_2017_2195",
+    "doc_id": "entso_ebgl_2017_2195",
+    "reference_answer": "## _Article 41_ \n\n## **Market-based allocation process** \n\n1. By two years after entry into force of this Regulation, all TSOs of a capacity calculation region may develop a proposal for a methodology for a market-based allocation process of cross-zonal capacity for the exchange of balancing capacity or sharing of reserves. This methodology shall apply for the exchange of balancing capacity or sharing of reserves with a contracting period of not more than one day and where the contracting is done not more than one week in advance of the provision of the balancing capacity. The methodology shall include: \n\n(a)  the notification process for the use of the market-based allocation process; \n\n- (b)  a detailed description of how to determine the actual market value of cross-zonal capacity for the exchange of balancing capacity or sharing of reserves, and the forecasted market value of cross-zonal capacity for the exchange of energy, and if applicable the actual market value of cross-zonal capacity for exchanges of energy and the forecasted market value of cross-zonal capacity for the exchange of balancing capacity or sharing of reserves; \n\n- (c)  a detailed description of the pricing method, the firmness regime and the sharing of congestion income for the cross-zonal capacity that has been allocated to bids for the exchange of balancing capacity or sharing of reserves via the market-based allocation process; \n\n- (d)  the process to define the maximum volume of allocated cross-zonal capacity for the exchange of balancing capacity or sharing of reserves pursuant to paragraph 2. \n\n2. Cross-zonal capacity allocated on a market-based process shall be limited to 10 % of the available capacity for the exchange of energy of the previous relevant calendar year between the respective bidding zones or, in case of new interconnectors, 10 % of the total installed technical capacity of those new interconnectors. \n\nThis volume limitation may not apply where the contracting is done not more than two days in advance of the provision of the balancing capacity or for bidding zone borders connected through DC interconnectors until the cooptimised allocation process is harmonised at Union level pursuant to Article 38(3). \n\n3. This methodology shall be based on a comparison of the actual market value of cross-zonal capacity for the exchange of balancing capacity or sharing of reserves and the forecasted market value of cross-zonal capacity for the exchange of energy, or on a comparison of the forecasted market value of cross-zonal capacity for the exchange of balancing capacity or sharing of reserves, and the actual market value of cross-zonal capacity for the exchange of energy. \n\n4. The pricing method, the firmness regime and the sharing of congestion income for cross-zonal capacity that has been allocated for the exchange of balancing capacity or sharing of reserves via the market-based process shall ensure equal treatment with the cross-zonal capacity allocated for the exchange of energy. \n\n5. Cross-zonal capacity allocated for the exchange of balancing capacity or sharing of reserves via the market-based allocation process shall be used only for the exchange of balancing capacity or sharing of reserves and associated exchange of balancing energy. \n\nOfficial Journal of the European Union \n\nL 312/41 \n\n28.11.2017 \n\nEN",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ebgl_2017_2195"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ebgl_2017_2195:article:41"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Market-based allocation process",
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  },
+  {
+    "query_id": "q059",
+    "question": "What does 'data holder' mean in data_act_2023_2854?",
+    "doc_id": "data_act_2023_2854",
+    "reference_answer": "## _Article 12_ \n\n## **Scope of obligations for data holders obliged pursuant to Union law to make data available** \n\n1. This Chapter shall apply where, in business-to-business relations, a data holder is obliged under Article 5 or under applicable Union law or national legislation adopted in accordance with Union law, to make data available to a data recipient. \n\n2. A contractual term in a data sharing agreement which, to the detriment of one party, or, where applicable, to the detriment of the user, excludes the application of this Chapter, derogates from it, or varies its effect, shall not be binding on that party. \n\n## CHAPTER IV \n\n## **UNFAIR CONTRACTUAL TERMS RELATED TO DATA ACCESS AND USE BETWEEN ENTERPRISES**",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "data_act_2023_2854"
+    ],
+    "relevant_chunk_ids": [
+      "data_act_2023_2854:article:12"
+    ],
+    "relevant_entities": [
+      "data holder"
+    ],
+    "relevant_relationships": [],
+    "category": "term",
+    "difficulty": "medium",
+    "term": "data holder",
+    "article_title": null,
+    "metadata": {},
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": true
+    }
+  },
+  {
+    "query_id": "q060",
+    "question": "Cross-zonal capacity calculation obligations under entso_ebgl_2017_2195",
+    "doc_id": "entso_ebgl_2017_2195",
+    "reference_answer": "_Article 37_ \n\n## **Cross-zonal capacity calculation** \n\n1. After the intraday-cross-zonal gate closure time, TSOs shall continuously update the availability of cross-zonal capacity for the exchange of balancing energy or for operating the imbalance netting process. Cross-zonal capacity shall be updated every time a portion of cross-zonal capacity has been used or when cross-zonal capacity has been recalculated. \n\n2. Before the implementation of the capacity calculation methodology pursuant to paragraph 3, TSOs shall use the cross-zonal capacity remaining after the intraday cross-zonal gate closure time. \n\n3. By five years after entry into force of this Regulation, all TSOs of a capacity calculation region shall develop a methodology for cross-zonal capacity calculation within the balancing timeframe for the exchange of balancing energy or for operating the imbalance netting process. Such methodology shall avoid market distortions and shall be consistent with the cross-zonal capacity calculation methodology applied in the intraday timeframe established under Regulation (EU) 2015/1222. \n\nOfficial Journal of the European Union \n\nL 312/38 \n\n28.11.2017 \n\nEN \n\n_CHAPTER 2_ \n\n## _**Exchange of balancing capacity or sharing of reserves**_",
+    "reference_basis": "target_chunk_text",
+    "relevant_document_ids": [
+      "entso_ebgl_2017_2195"
+    ],
+    "relevant_chunk_ids": [
+      "entso_ebgl_2017_2195:article:37"
+    ],
+    "relevant_entities": [],
+    "relevant_relationships": [],
+    "category": "article",
+    "difficulty": "easy",
+    "term": null,
+    "article_title": "Cross-zonal capacity calculation",
+    "metadata": {
+      "n_targets_that_are_training_positives": 49
+    },
+    "leakage": {
+      "target_is_training_positive": true,
+      "question_matches_training_query": false
+    }
+  }
+]

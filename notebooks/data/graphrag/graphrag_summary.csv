@@ -1,0 +1,31 @@
+query,doc,target,hit5,hit10,insufficient,cited,invented,elapsed_ms
+Establishment and mission of regional coordination centres   who has this obligation under elec_reg_2019_943?,elec_reg_2019_943,elec_reg_2019_943:article:35,False,False,False,5,[],19391
+Conformity assessment bodies of third countries   who has this obligation under eu_ai_act_2024_1689?,eu_ai_act_2024_1689,eu_ai_act_2024_1689:article:39,False,False,False,2,[],15855
+General provisions   who has this obligation under entso_ncrfg_2016_631?,entso_ncrfg_2016_631,entso_ncrfg_2016_631:article:23,False,False,False,2,[],6517
+Implementation of the reference model   who has this obligation under metering_data_2023_1162?,metering_data_2023_1162,metering_data_2023_1162:article:3,True,True,False,2,[],6507
+Cross-zonal capacity calculation   who has this obligation under entso_ebgl_2017_2195?,entso_ebgl_2017_2195,entso_ebgl_2017_2195:article:37,False,False,False,4,[],17561
+Procedure for handling forced outages   who has this obligation under entso_sogl_2017_1485?,entso_sogl_2017_1485,entso_sogl_2017_1485:article:102,True,True,False,2,[],5030
+What does 'storage' mean in acer_remit_guidance?,acer_remit_guidance,acer_remit_guidance:sentence:23395-23624,False,False,False,0,[],6739
+Placing of crypto-assets   who has this obligation under mica_2023_1114?,mica_2023_1114,mica_2023_1114:article:79,False,False,False,7,[],18866
+Exchange of FRR within a synchronous area   who has this obligation under entso_sogl_2017_1485?,entso_sogl_2017_1485,entso_sogl_2017_1485:article:167,False,False,False,3,[],12625
+Data protection by design and by default   who has this obligation under gdpr_2016_679?,gdpr_2016_679,gdpr_2016_679:article:25,True,True,False,4,[],18129
+Sharing of RR within a synchronous area   who has this obligation under entso_sogl_2017_1485?,entso_sogl_2017_1485,entso_sogl_2017_1485:article:170,False,False,False,3,[],11108
+Allocation of cross-zonal capacity across timeframes   who has this obligation under elec_reg_2019_943?,elec_reg_2019_943,elec_reg_2019_943:article:17,True,True,False,2,[],5979
+Investment of the reserve of assets   who has this obligation under mica_2023_1114?,mica_2023_1114,mica_2023_1114:article:38,False,False,False,5,[],19169
+Control area adequacy up to and including week-ahead   who has this obligation under entso_sogl_2017_1485?,entso_sogl_2017_1485,entso_sogl_2017_1485:article:106,True,True,False,5,[],9312
+Robustness requirements applicable to AC-connected offshore power park modules   who has this obligation under entso_ncrfg_2016_631?,entso_ncrfg_2016_631,entso_ncrfg_2016_631:article:26,False,False,False,3,[],11820
+Regional outage coordination   who has this obligation under entso_sogl_2017_1485?,entso_sogl_2017_1485,entso_sogl_2017_1485:article:80,False,False,False,7,[],13344
+Right of withdrawal   who has this obligation under mica_2023_1114?,mica_2023_1114,mica_2023_1114:article:13,True,True,False,1,[],11214
+Monitoring and determination of system states by TSOs   who has this obligation under entso_sogl_2017_1485?,entso_sogl_2017_1485,entso_sogl_2017_1485:article:19,False,False,False,4,[],13772
+Right to restriction of processing   who has this obligation under gdpr_2016_679?,gdpr_2016_679,gdpr_2016_679:article:18,False,False,False,4,[],11414
+"Availability of TSO's means, tools and facilities   who has this obligation under entso_sogl_2017_1485?",entso_sogl_2017_1485,entso_sogl_2017_1485:article:24,False,False,False,0,[],7600
+Orderly wind-down of crypto-asset service providers   who has this obligation under mica_2023_1114?,mica_2023_1114,mica_2023_1114:article:74,True,True,False,11,[],9715
+"Day-ahead, intraday and close to real-time operational security analysis   who has this obligation under entso_sogl_2017_1485?",entso_sogl_2017_1485,entso_sogl_2017_1485:article:74,False,False,False,4,[],14275
+Fundamental rights impact assessment for high-risk AI systems   who has this obligation under eu_ai_act_2024_1689?,eu_ai_act_2024_1689,eu_ai_act_2024_1689:article:27,False,False,False,2,[],13060
+Competent authorities and single points of contact   who has this obligation under nis2_dir_2022_2555?,nis2_dir_2022_2555,nis2_dir_2022_2555:article:8,False,False,False,2,[],10471
+Responsibility of the SGUs   who has this obligation under entso_sogl_2017_1485?,entso_sogl_2017_1485,entso_sogl_2017_1485:article:54,True,True,False,2,[],8386
+Obligations of offerors and persons seeking admission to trading of crypto-assets other than asset-referenced   who has this obligation under mica_2023_1114?,mica_2023_1114,mica_2023_1114:article:14,False,False,False,6,[],16846
+What does 'This' mean in acer_remit_guidance?,acer_remit_guidance,acer_remit_guidance:sentence:3111-3723,False,False,False,0,[],4803
+Technical aspects of switching   who has this obligation under data_act_2023_2854?,data_act_2023_2854,data_act_2023_2854:article:30,False,False,False,1,[],7596
+Cooperation within and between regional coordination centres   who has this obligation under elec_reg_2019_943?,elec_reg_2019_943,elec_reg_2019_943:article:38,False,False,False,4,[],20527
+Transitional measures   who has this obligation under eidas_2014_910?,eidas_2014_910,eidas_2014_910:article:51,True,True,False,1,[],9648

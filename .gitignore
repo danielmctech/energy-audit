@@ -25,32 +25,59 @@ env/
 .env
 !.env.example
 
-# ChromaDB vector store (large binary, rebuilt from corpus)
-data/chromadb/
-*.chroma
+# Pickled artifacts (dense indexes etc.)
+*.pkl
+*.pickle
 
-# Regulatory corpus documents (large PDFs, add manually)
-data/regulations/
-!data/regulations/.gitkeep
+# Source corpus (large PDFs, add manually)
+data/raw/
+
+# Processed markdown (rebuilt by notebook 02, safe to regenerate)
+data/processed/
 
 # Generated audit outputs
 outputs/
-!outputs/.gitkeep
+
+# Notebook run outputs (parser evaluation CSVs, ground truth JSONs,
+# structure maps, AST chunks, graph, retrieval index + finetuned
+# adapters). All rebuilt by notebooks 02-08.
+notebooks/data/llm_cache/
+notebooks/data/evaluations/
+notebooks/data/ground_truth/
+notebooks/data/structure_maps/
+notebooks/data/ast/
+notebooks/data/graph/
+notebooks/data/retrieval/
+
+# Large regenerable artifacts (rebuilt by Ollama / the evaluation harness;
+# kept out of git so the repo stays light). Figures (PNG), small aggregate
+# result tables (CSV/JSON), the benchmark definition, and per-query evidence
+# JSONLs are intentionally KEPT — they are the citation-grade artifacts.
+notebooks/data/neo4j/
+notebooks/data/evaluation/generation/
+notebooks/data/evaluation/pre_hybrid_gen_flip/
 
 # Ollama model files (managed by ollama CLI, not git)
 *.gguf
 *.bin
+
+# SQLite / database files
+*.db
+*.sqlite
 
 # VS Code
 .vscode/
 !.vscode/extensions.json
 !.vscode/settings.json
 
-# OS 
+# OS files
 .DS_Store
 Thumbs.db
 *~
 
-# Logs 
+# Logs
 *.log
 logs/
+
+# Cline Rules
+.clinerules

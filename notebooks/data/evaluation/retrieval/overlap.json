@@ -1,0 +1,25 @@
+{
+  "jaccard": {
+    "dense~sparse": 0.2519,
+    "dense~graph": 0.2423,
+    "dense~hybrid": 0.4787,
+    "sparse~graph": 0.8023,
+    "sparse~hybrid": 0.5061,
+    "graph~hybrid": 0.4662
+  },
+  "complementarity": {
+    "k": 5,
+    "unique_relevant_only_by": {
+      "dense": 3,
+      "sparse": 0,
+      "graph": 0
+    },
+    "queries_with_no_method_hitting_target": 2,
+    "targets_found_only_after_fusion": 0,
+    "core_systems": [
+      "dense",
+      "sparse",
+      "graph"
+    ]
+  }
+}
